@@ -133,7 +133,7 @@ produces the C header for the driver.
 <p align="center">
   <img src="figures/synth_sweep.png" alt="Synthesis area vs clock period" width="58%">
   &nbsp;
-  <img src="figures/layout.png" alt="Placed and routed layout" width="36%">
+  <img src="figures/layout.png" alt="Placed and routed layout" width="60%">
 </p>
 
 The sweep's knee sits at 7 ns; below 6.5 ns the SRAM → OBI read path
