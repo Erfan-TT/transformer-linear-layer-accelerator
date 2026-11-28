@@ -1,0 +1,73 @@
+Information: Updating design information... (UID-85)
+Warning: Design 'basil_linear_accel' contains 3 high-fanout nets. A fanout number of 1000 will be used for delay calculations involving these nets. (TIM-134)
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+Design : basil_linear_accel
+Version: S-2021.06-SP4
+Date   : Sun Nov  8 04:40:25 2026
+****************************************
+
+ # A fanout number of 1000 was used for high fanout net computations.
+
+Operating Conditions: sg13g2_stdcell_slow_1p08V_125C   Library: sg13g2_stdcell_slow_1p08V_125C
+Wire Load Model Mode: top
+
+  Startpoint: u_compute_tree/g_col[1].g_delayed.w_q_reg[0][14]
+              (rising edge-triggered flip-flop clocked by MY_CLK)
+  Endpoint: u_compute_tree/g_col[1].g_row[2].PE_i/S_reg[8]
+            (rising edge-triggered flip-flop clocked by MY_CLK)
+  Path Group: MY_CLK
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  basil_linear_accel 10k                   sg13g2_stdcell_slow_1p08V_125C
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock MY_CLK (rise edge)                                0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  u_compute_tree/g_col[1].g_delayed.w_q_reg[0][14]/CLK (sg13g2_dfrbpq_2)     0.00 #     0.00 r
+  u_compute_tree/g_col[1].g_delayed.w_q_reg[0][14]/Q (sg13g2_dfrbpq_2)     0.38     0.38 r
+  u_compute_tree/U1089/Y (sg13g2_a21oi_1)                 0.25       0.62 f
+  u_compute_tree/U1088/Y (sg13g2_inv_1)                   0.23       0.86 r
+  u_compute_tree/U4959/Y (sg13g2_inv_1)                   0.44       1.30 f
+  u_compute_tree/U15863/Y (sg13g2_a22oi_1)                0.56       1.86 r
+  u_compute_tree/U190/Y (sg13g2_inv_1)                    0.26       2.11 f
+  u_compute_tree/U15868/Y (sg13g2_a22oi_1)                0.22       2.34 r
+  u_compute_tree/U15869/Y (sg13g2_xnor2_1)                0.64       2.98 r
+  u_compute_tree/U6281/Y (sg13g2_inv_1)                   0.47       3.45 f
+  u_compute_tree/U18120/Y (sg13g2_a22oi_1)                0.28       3.73 r
+  u_compute_tree/U18134/Y (sg13g2_xnor2_1)                0.34       4.07 r
+  u_compute_tree/U18135/Y (sg13g2_xnor2_1)                0.33       4.40 r
+  u_compute_tree/U18136/Y (sg13g2_inv_1)                  0.16       4.56 f
+  u_compute_tree/U18173/Y (sg13g2_xnor2_1)                0.27       4.83 r
+  u_compute_tree/U4365/Y (sg13g2_nand2_1)                 0.26       5.09 f
+  u_compute_tree/U4904/Y (sg13g2_nand2_1)                 0.21       5.30 r
+  u_compute_tree/U18283/Y (sg13g2_xnor2_1)                0.28       5.58 r
+  u_compute_tree/U4363/Y (sg13g2_nor2_1)                  0.21       5.79 f
+  u_compute_tree/U3623/Y (sg13g2_nor2b_2)                 0.18       5.97 r
+  u_compute_tree/U5554/Y (sg13g2_xnor2_1)                 0.30       6.27 r
+  u_compute_tree/U5553/Y (sg13g2_xnor2_1)                 0.21       6.48 f
+  u_compute_tree/U18285/Y (sg13g2_o21ai_1)                0.19       6.67 r
+  u_compute_tree/g_col[1].g_row[2].PE_i/S_reg[8]/D (sg13g2_dfrbpq_1)     0.00     6.67 r
+  data arrival time                                                  6.67
+
+  clock MY_CLK (rise edge)                                7.00       7.00
+  clock network delay (ideal)                             0.00       7.00
+  clock uncertainty                                      -0.07       6.93
+  u_compute_tree/g_col[1].g_row[2].PE_i/S_reg[8]/CLK (sg13g2_dfrbpq_1)     0.00     6.93 r
+  library setup time                                     -0.26       6.67
+  data required time                                                 6.67
+  --------------------------------------------------------------------------
+  data required time                                                 6.67
+  data arrival time                                                 -6.67
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+1

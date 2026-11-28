@@ -1,0 +1,85 @@
+ 
+****************************************
+Report : qor
+Design : basil_linear_accel
+Version: S-2021.06-SP4
+Date   : Sun Nov  8 01:46:31 2026
+****************************************
+
+
+  Timing Path Group 'MY_CLK'
+  -----------------------------------
+  Levels of Logic:              54.00
+  Critical Path Length:          9.71
+  Critical Path Slack:           0.00
+  Critical Path Clk Period:     10.00
+  Total Negative Slack:          0.00
+  No. of Violating Paths:        0.00
+  Worst Hold Violation:         -0.53
+  Total Hold Violation:        -60.59
+  No. of Hold Violations:      128.00
+  -----------------------------------
+
+
+  Cell Count
+  -----------------------------------
+  Hierarchical Cell Count:         17
+  Hierarchical Port Count:        462
+  Leaf Cell Count:              32070
+  Buf/Inv Cell Count:            4955
+  Buf Cell Count:                1072
+  Inv Cell Count:                3883
+  CT Buf/Inv Cell Count:            0
+  Combinational Cell Count:     29522
+  Sequential Cell Count:         2548
+  Macro Count:                      0
+  -----------------------------------
+
+
+  Area
+  -----------------------------------
+  Combinational Area:   283997.444132
+  Noncombinational Area:
+                        124411.593664
+  Buf/Inv Area:          29565.648222
+  Total Buffer Area:          8106.74
+  Total Inverter Area:       21458.91
+  Macro/Black Box Area:
+                       1155199.500000
+  Net Area:             521852.804056
+  -----------------------------------
+  Cell Area:           1563608.537796
+  Design Area:         2085461.341852
+
+
+  Design Rules
+  -----------------------------------
+  Total Number of Nets:         32926
+  Nets With Violations:             0
+  Max Trans Violations:             0
+  Max Cap Violations:               0
+  -----------------------------------
+
+
+  Hostname: isaserver
+
+  Compile CPU Statistics
+  -----------------------------------------
+  Resource Sharing:                   23.24
+  Logic Optimization:                 43.85
+  Mapping Optimization:              163.80
+  -----------------------------------------
+  Overall Compile Time:              738.32
+  Overall Compile Wall Clock Time:  1240.10
+
+  --------------------------------------------------------------------
+
+  Design  WNS: 0.00  TNS: 0.00  Number of Violating Paths: 0
+
+
+  Design (Hold)  WNS: 0.53  TNS: 60.59  Number of Violating Paths: 128
+
+  --------------------------------------------------------------------
+
+
+1

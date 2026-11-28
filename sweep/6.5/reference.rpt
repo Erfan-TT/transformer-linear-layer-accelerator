@@ -1,0 +1,401 @@
+ 
+****************************************
+Report : reference
+Design : basil_linear_accel
+Version: S-2021.06-SP4
+Date   : Sun Nov  8 05:12:30 2026
+****************************************
+
+Attributes:
+    b - black box (unknown)
+   bo - allows boundary optimization
+    d - dont_touch
+   mo - map_only
+    h - hierarchical
+    n - noncombinational
+    r - removable
+    s - synthetic operator
+    u - contains unmapped logic
+
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+RM_IHPSG13_2P_256x32_c2_bm_bist
+                   RM_IHPSG13_2P_256x32_c2_bm_bist_slow_1p08V_125C
+                              96266.625000      12  1155199.500000
+                                                                  b
+SNPS_CLOCK_GATE_HIGH_basil_linear_accel_0
+                                 30.844801       1     30.844801  b, h
+SNPS_CLOCK_GATE_HIGH_basil_linear_accel_1
+                                 30.844801       1     30.844801  b, h
+SNPS_CLOCK_GATE_HIGH_controller_ROW_PE4_COL_PE4_NUM_MUL4_OFFSET_W8_0
+                                 30.844801       1     30.844801  b, h
+SNPS_CLOCK_GATE_HIGH_controller_ROW_PE4_COL_PE4_NUM_MUL4_OFFSET_W8_1
+                                 30.844801       1     30.844801  b, h
+SNPS_CLOCK_GATE_HIGH_controller_ROW_PE4_COL_PE4_NUM_MUL4_OFFSET_W8_2
+                                 30.844801       1     30.844801  b, h
+SNPS_CLOCK_GATE_HIGH_prim_subreg_8_WO_00_0
+                                 30.844801       1     30.844801  b, h
+SNPS_CLOCK_GATE_HIGH_prim_subreg_8_WO_00_1_1
+                                 30.844801       1     30.844801  b, h
+SNPS_CLOCK_GATE_HIGH_prim_subreg_16_WO_0000_0_0
+                                 30.844801       1     30.844801  b, h
+SNPS_CLOCK_GATE_HIGH_prim_subreg_16_WO_0000_0_1
+                                 30.844801       1     30.844801  b, h
+SNPS_CLOCK_GATE_HIGH_prim_subreg_16_WO_0000_0_2
+                                 30.844801       1     30.844801  b, h
+SNPS_CLOCK_GATE_HIGH_prim_subreg_16_WO_0000_0_3
+                                 30.844801       1     30.844801  b, h
+SNPS_CLOCK_GATE_HIGH_sram_bank_DATA_WIDTH128_NUM_WORDS256_0
+                                 30.844801       1     30.844801  b, h
+SNPS_CLOCK_GATE_HIGH_sram_bank_DATA_WIDTH128_NUM_WORDS256_1_0
+                                 30.844801       1     30.844801  b, h
+SNPS_CLOCK_GATE_HIGH_sram_bank_DATA_WIDTH128_NUM_WORDS256_1_1
+                                 30.844801       1     30.844801  b, h
+compute_tree_ROW_PE4_COL_PE4_IN_W8_NUM_MUL4_ACC_W32_SHIFT_W5
+                              429056.039501
+                                                 1  429056.039501 b, h, n
+sg13g2_a21o_1      sg13g2_stdcell_slow_1p08V_125C
+                                 12.700800       8    101.606400  
+sg13g2_a21oi_1     sg13g2_stdcell_slow_1p08V_125C
+                                  9.072000      13    117.935994  
+sg13g2_a21oi_2     sg13g2_stdcell_slow_1p08V_125C
+                                 14.515200       1     14.515200  
+sg13g2_a22oi_1     sg13g2_stdcell_slow_1p08V_125C
+                                 10.848600     314   3406.460522  
+sg13g2_a221oi_1    sg13g2_stdcell_slow_1p08V_125C
+                                 14.515200       7    101.606398  
+sg13g2_and2_1      sg13g2_stdcell_slow_1p08V_125C
+                                  9.072000      40    362.879982  
+sg13g2_and4_1      sg13g2_stdcell_slow_1p08V_125C
+                                 14.515200      32    464.486389  
+sg13g2_buf_1       sg13g2_stdcell_slow_1p08V_125C
+                                  7.257600     141   1023.321576  
+sg13g2_buf_2       sg13g2_stdcell_slow_1p08V_125C
+                                  9.072000       9     81.647996  
+sg13g2_dfrbp_1     sg13g2_stdcell_slow_1p08V_125C
+                                 52.617599       1     52.617599  n
+sg13g2_dfrbpq_1    sg13g2_stdcell_slow_1p08V_125C
+                                 48.988800     144   7054.387207  n
+sg13g2_dfrbpq_2    sg13g2_stdcell_slow_1p08V_125C
+                                 50.803200       2    101.606400  n
+sg13g2_inv_1       sg13g2_stdcell_slow_1p08V_125C
+                                  5.443200     238   1295.481627  
+sg13g2_inv_2       sg13g2_stdcell_slow_1p08V_125C
+                                  7.257600       3     21.772799  
+sg13g2_inv_4       sg13g2_stdcell_slow_1p08V_125C
+                                 10.886400       1     10.886400  
+sg13g2_nand2_1     sg13g2_stdcell_slow_1p08V_125C
+                                  7.257600      40    290.303993  
+sg13g2_nand2_2     sg13g2_stdcell_slow_1p08V_125C
+                                 10.886400       2     21.772800  
+sg13g2_nand2b_1    sg13g2_stdcell_slow_1p08V_125C
+                                  9.072000      10     90.719995  
+sg13g2_nand2b_2    sg13g2_stdcell_slow_1p08V_125C
+                                 14.515200       2     29.030399  
+sg13g2_nand3_1     sg13g2_stdcell_slow_1p08V_125C
+                                  9.072000      52    471.743977  
+sg13g2_nand3b_1    sg13g2_stdcell_slow_1p08V_125C
+                                 12.700800       5     63.504000  
+sg13g2_nand4_1     sg13g2_stdcell_slow_1p08V_125C
+                                 10.886400       7     76.204802  
+sg13g2_nor2_1      sg13g2_stdcell_slow_1p08V_125C
+                                  7.257600     135    979.775977  
+sg13g2_nor2_2      sg13g2_stdcell_slow_1p08V_125C
+                                 10.886400       2     21.772800  
+sg13g2_nor2b_1     sg13g2_stdcell_slow_1p08V_125C
+                                  9.072000     178   1614.815920  
+sg13g2_nor2b_2     sg13g2_stdcell_slow_1p08V_125C
+                                 12.700800       1     12.700800  
+sg13g2_nor3_1      sg13g2_stdcell_slow_1p08V_125C
+                                  9.072000      27    244.943988  
+sg13g2_nor3_2      sg13g2_stdcell_slow_1p08V_125C
+                                 16.329599       1     16.329599  
+sg13g2_nor4_1      sg13g2_stdcell_slow_1p08V_125C
+                                 10.886400      15    163.296003  
+sg13g2_nor4_2      sg13g2_stdcell_slow_1p08V_125C
+                                 21.772800       1     21.772800  
+sg13g2_o21ai_1     sg13g2_stdcell_slow_1p08V_125C
+                                  9.072000      29    263.087987  
+sg13g2_or2_1       sg13g2_stdcell_slow_1p08V_125C
+                                  9.072000       3     27.215999  
+sg13g2_or3_1       sg13g2_stdcell_slow_1p08V_125C
+                                 12.700800       2     25.401600  
+sg13g2_or4_1       sg13g2_stdcell_slow_1p08V_125C
+                                 14.515200       2     29.030399  
+sg13g2_slgcp_1     sg13g2_stdcell_slow_1p08V_125C
+                                 30.844801       1     30.844801  b, d
+sg13g2_tiehi       sg13g2_stdcell_slow_1p08V_125C
+                                  7.257600       1      7.257600  
+sg13g2_tielo       sg13g2_stdcell_slow_1p08V_125C
+                                  7.257600       1      7.257600  
+sg13g2_xnor2_1     sg13g2_stdcell_slow_1p08V_125C
+                                 14.515200      23    333.849592  
+sg13g2_xor2_1      sg13g2_stdcell_slow_1p08V_125C
+                                 14.515200      33    479.001589  
+-----------------------------------------------------------------------------
+Total 55 references                                 1604220.214224
+
+****************************************
+Design: SNPS_CLOCK_GATE_HIGH_basil_linear_accel_0 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+sg13g2_slgcp_1     sg13g2_stdcell_slow_1p08V_125C
+                                 30.844801       1     30.844801  b, d
+-----------------------------------------------------------------------------
+Total 1 references                                     30.844801
+
+****************************************
+Design: SNPS_CLOCK_GATE_HIGH_basil_linear_accel_1 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+sg13g2_slgcp_1     sg13g2_stdcell_slow_1p08V_125C
+                                 30.844801       1     30.844801  b, d
+-----------------------------------------------------------------------------
+Total 1 references                                     30.844801
+
+****************************************
+Design: SNPS_CLOCK_GATE_HIGH_controller_ROW_PE4_COL_PE4_NUM_MUL4_OFFSET_W8_0 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+sg13g2_slgcp_1     sg13g2_stdcell_slow_1p08V_125C
+                                 30.844801       1     30.844801  b, d
+-----------------------------------------------------------------------------
+Total 1 references                                     30.844801
+
+****************************************
+Design: SNPS_CLOCK_GATE_HIGH_controller_ROW_PE4_COL_PE4_NUM_MUL4_OFFSET_W8_1 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+sg13g2_slgcp_1     sg13g2_stdcell_slow_1p08V_125C
+                                 30.844801       1     30.844801  b, d
+-----------------------------------------------------------------------------
+Total 1 references                                     30.844801
+
+****************************************
+Design: SNPS_CLOCK_GATE_HIGH_controller_ROW_PE4_COL_PE4_NUM_MUL4_OFFSET_W8_2 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+sg13g2_slgcp_1     sg13g2_stdcell_slow_1p08V_125C
+                                 30.844801       1     30.844801  b, d
+-----------------------------------------------------------------------------
+Total 1 references                                     30.844801
+
+****************************************
+Design: SNPS_CLOCK_GATE_HIGH_prim_subreg_8_WO_00_0 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+sg13g2_slgcp_1     sg13g2_stdcell_slow_1p08V_125C
+                                 30.844801       1     30.844801  b, d
+-----------------------------------------------------------------------------
+Total 1 references                                     30.844801
+
+****************************************
+Design: SNPS_CLOCK_GATE_HIGH_prim_subreg_8_WO_00_1_1 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+sg13g2_slgcp_1     sg13g2_stdcell_slow_1p08V_125C
+                                 30.844801       1     30.844801  b, d
+-----------------------------------------------------------------------------
+Total 1 references                                     30.844801
+
+****************************************
+Design: SNPS_CLOCK_GATE_HIGH_prim_subreg_16_WO_0000_0_0 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+sg13g2_slgcp_1     sg13g2_stdcell_slow_1p08V_125C
+                                 30.844801       1     30.844801  b, d
+-----------------------------------------------------------------------------
+Total 1 references                                     30.844801
+
+****************************************
+Design: SNPS_CLOCK_GATE_HIGH_prim_subreg_16_WO_0000_0_1 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+sg13g2_slgcp_1     sg13g2_stdcell_slow_1p08V_125C
+                                 30.844801       1     30.844801  b, d
+-----------------------------------------------------------------------------
+Total 1 references                                     30.844801
+
+****************************************
+Design: SNPS_CLOCK_GATE_HIGH_prim_subreg_16_WO_0000_0_2 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+sg13g2_slgcp_1     sg13g2_stdcell_slow_1p08V_125C
+                                 30.844801       1     30.844801  b, d
+-----------------------------------------------------------------------------
+Total 1 references                                     30.844801
+
+****************************************
+Design: SNPS_CLOCK_GATE_HIGH_prim_subreg_16_WO_0000_0_3 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+sg13g2_slgcp_1     sg13g2_stdcell_slow_1p08V_125C
+                                 30.844801       1     30.844801  b, d
+-----------------------------------------------------------------------------
+Total 1 references                                     30.844801
+
+****************************************
+Design: SNPS_CLOCK_GATE_HIGH_sram_bank_DATA_WIDTH128_NUM_WORDS256_0 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+sg13g2_slgcp_1     sg13g2_stdcell_slow_1p08V_125C
+                                 30.844801       1     30.844801  b, d
+-----------------------------------------------------------------------------
+Total 1 references                                     30.844801
+
+****************************************
+Design: SNPS_CLOCK_GATE_HIGH_sram_bank_DATA_WIDTH128_NUM_WORDS256_1_0 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+sg13g2_slgcp_1     sg13g2_stdcell_slow_1p08V_125C
+                                 30.844801       1     30.844801  b, d
+-----------------------------------------------------------------------------
+Total 1 references                                     30.844801
+
+****************************************
+Design: SNPS_CLOCK_GATE_HIGH_sram_bank_DATA_WIDTH128_NUM_WORDS256_1_1 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+sg13g2_slgcp_1     sg13g2_stdcell_slow_1p08V_125C
+                                 30.844801       1     30.844801  b, d
+-----------------------------------------------------------------------------
+Total 1 references                                     30.844801
+
+****************************************
+Design: compute_tree_ROW_PE4_COL_PE4_IN_W8_NUM_MUL4_ACC_W32_SHIFT_W5 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+SNPS_CLOCK_GATE_HIGH_row_requant_unit_00000020_00000005_00000004_0_1
+                                 30.844801       1     30.844801  b, h
+SNPS_CLOCK_GATE_HIGH_row_requant_unit_00000020_00000005_00000004_0_2
+                                 30.844801       1     30.844801  b, h
+sg13g2_a21o_1      sg13g2_stdcell_slow_1p08V_125C
+                                 12.700800     228   2895.782387  
+sg13g2_a21o_2      sg13g2_stdcell_slow_1p08V_125C
+                                 14.515200      14    203.212795  
+sg13g2_a21oi_1     sg13g2_stdcell_slow_1p08V_125C
+                                  9.072000    1762  15984.863207  
+sg13g2_a21oi_2     sg13g2_stdcell_slow_1p08V_125C
+                                 14.515200     248   3599.769516  
+sg13g2_a22oi_1     sg13g2_stdcell_slow_1p08V_125C
+                                 10.848600    3567  38696.957582  
+sg13g2_a221oi_1    sg13g2_stdcell_slow_1p08V_125C
+                                 14.515200     102   1480.550365  
+sg13g2_and2_1      sg13g2_stdcell_slow_1p08V_125C
+                                  9.072000    1174  10650.527472  
+sg13g2_and2_2      sg13g2_stdcell_slow_1p08V_125C
+                                 10.886400      29    315.705606  
+sg13g2_and3_1      sg13g2_stdcell_slow_1p08V_125C
+                                 12.700800      15    190.511999  
+sg13g2_buf_1       sg13g2_stdcell_slow_1p08V_125C
+                                  7.257600     607   4405.363097  
+sg13g2_buf_2       sg13g2_stdcell_slow_1p08V_125C
+                                  9.072000     147   1333.583934  
+sg13g2_buf_4       sg13g2_stdcell_slow_1p08V_125C
+                                 14.515200      62    899.942379  
+sg13g2_buf_8       sg13g2_stdcell_slow_1p08V_125C
+                                 23.587200      31    731.203205  
+sg13g2_buf_16      sg13g2_stdcell_slow_1p08V_125C
+                                 45.360001       1     45.360001  
+sg13g2_dfrbp_1     sg13g2_stdcell_slow_1p08V_125C
+                                 52.617599       5    263.087997  n
+sg13g2_dfrbp_2     sg13g2_stdcell_slow_1p08V_125C
+                                 54.431999       1     54.431999  n
+sg13g2_dfrbpq_1    sg13g2_stdcell_slow_1p08V_125C
+                                 48.988800    2293  112331.318512 n
+sg13g2_dfrbpq_2    sg13g2_stdcell_slow_1p08V_125C
+                                 50.803200      73   3708.633583  n
+sg13g2_inv_1       sg13g2_stdcell_slow_1p08V_125C
+                                  5.443200    4875  26535.600543  
+sg13g2_inv_2       sg13g2_stdcell_slow_1p08V_125C
+                                  7.257600     490   3556.223917  
+sg13g2_inv_4       sg13g2_stdcell_slow_1p08V_125C
+                                 10.886400     183   1992.211241  
+sg13g2_inv_8       sg13g2_stdcell_slow_1p08V_125C
+                                 18.143999      31    562.463972  
+sg13g2_mux2_1      sg13g2_stdcell_slow_1p08V_125C
+                                 18.143999      57   1034.207949  
+sg13g2_mux2_2      sg13g2_stdcell_slow_1p08V_125C
+                                 19.958401       1     19.958401  
+sg13g2_nand2_1     sg13g2_stdcell_slow_1p08V_125C
+                                  7.257600    4443  32245.516047  
+sg13g2_nand2_2     sg13g2_stdcell_slow_1p08V_125C
+                                 10.886400    1037  11289.197031  
+sg13g2_nand2b_1    sg13g2_stdcell_slow_1p08V_125C
+                                  9.072000     528   4790.015762  
+sg13g2_nand2b_2    sg13g2_stdcell_slow_1p08V_125C
+                                 14.515200       6     87.091198  
+sg13g2_nand3_1     sg13g2_stdcell_slow_1p08V_125C
+                                  9.072000     185   1678.319917  
+sg13g2_nand3b_1    sg13g2_stdcell_slow_1p08V_125C
+                                 12.700800       4     50.803200  
+sg13g2_nand4_1     sg13g2_stdcell_slow_1p08V_125C
+                                 10.886400      16    174.182404  
+sg13g2_nor2_1      sg13g2_stdcell_slow_1p08V_125C
+                                  7.257600    2632  19102.002754  
+sg13g2_nor2_2      sg13g2_stdcell_slow_1p08V_125C
+                                 10.886400     366   3984.422482  
+sg13g2_nor2b_1     sg13g2_stdcell_slow_1p08V_125C
+                                  9.072000     856   7765.631615  
+sg13g2_nor2b_2     sg13g2_stdcell_slow_1p08V_125C
+                                 12.700800     241   3060.892786  
+sg13g2_nor3_1      sg13g2_stdcell_slow_1p08V_125C
+                                  9.072000      63    571.535972  
+sg13g2_nor3_2      sg13g2_stdcell_slow_1p08V_125C
+                                 16.329599      18    293.932789  
+sg13g2_nor4_1      sg13g2_stdcell_slow_1p08V_125C
+                                 10.886400       4     43.545601  
+sg13g2_o21ai_1     sg13g2_stdcell_slow_1p08V_125C
+                                  9.072000    2437  22108.462903  
+sg13g2_or2_1       sg13g2_stdcell_slow_1p08V_125C
+                                  9.072000     493   4472.495778  
+sg13g2_or2_2       sg13g2_stdcell_slow_1p08V_125C
+                                 10.886400       4     43.545601  
+sg13g2_or3_1       sg13g2_stdcell_slow_1p08V_125C
+                                 12.700800       8    101.606400  
+sg13g2_tiehi       sg13g2_stdcell_slow_1p08V_125C
+                                  7.257600       1      7.257600  
+sg13g2_tielo       sg13g2_stdcell_slow_1p08V_125C
+                                  7.257600       1      7.257600  
+sg13g2_xnor2_1     sg13g2_stdcell_slow_1p08V_125C
+                                 14.515200    4324  62763.723335  
+sg13g2_xor2_1      sg13g2_stdcell_slow_1p08V_125C
+                                 14.515200    1575  22861.439466  
+-----------------------------------------------------------------------------
+Total 48 references                                 429056.039501
+
+****************************************
+Design: SNPS_CLOCK_GATE_HIGH_row_requant_unit_00000020_00000005_00000004_0_1 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+sg13g2_slgcp_1     sg13g2_stdcell_slow_1p08V_125C
+                                 30.844801       1     30.844801  b, d
+-----------------------------------------------------------------------------
+Total 1 references                                     30.844801
+
+****************************************
+Design: SNPS_CLOCK_GATE_HIGH_row_requant_unit_00000020_00000005_00000004_0_2 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+sg13g2_slgcp_1     sg13g2_stdcell_slow_1p08V_125C
+                                 30.844801       1     30.844801  b, d
+-----------------------------------------------------------------------------
+Total 1 references                                     30.844801
+1

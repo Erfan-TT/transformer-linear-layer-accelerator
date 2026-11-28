@@ -1,0 +1,54 @@
+ 
+****************************************
+Report : power
+        -analysis_effort low
+Design : basil_linear_accel
+Version: S-2021.06-SP4
+Date   : Sun Nov  8 04:40:28 2026
+****************************************
+
+
+Library(s) Used:
+
+    sg13g2_stdcell_slow_1p08V_125C (File: <repo>/implementation/design_compiler/db/sg13g2_stdcell_slow_1p08V_125C.db)
+    RM_IHPSG13_2P_256x32_c2_bm_bist_slow_1p08V_125C (File: <repo>/implementation/design_compiler/db/RM_IHPSG13_2P_256x32_c2_bm_bist_slow_1p08V_125C.db)
+
+
+Operating Conditions: sg13g2_stdcell_slow_1p08V_125C   Library: sg13g2_stdcell_slow_1p08V_125C
+Wire Load Model Mode: top
+
+Design        Wire Load Model            Library
+------------------------------------------------
+basil_linear_accel     10k               sg13g2_stdcell_slow_1p08V_125C
+
+
+Global Operating Voltage = 1.08 
+Power-specific unit information :
+    Voltage Units = 1V
+    Capacitance Units = 1.000000pf
+    Time Units = 1ns
+    Dynamic Power Units = 1mW    (derived from V,C,T units)
+    Leakage Power Units = 1pW
+
+
+  Cell Internal Power  =   2.9576 mW    (3%)
+  Net Switching Power  =  82.7077 mW   (97%)
+                         ---------
+Total Dynamic Power    =  85.6653 mW  (100%)
+
+Cell Leakage Power     =  34.0034 uW
+
+
+                 Internal         Switching           Leakage            Total
+Power Group      Power            Power               Power              Power   (   %    )  Attrs
+--------------------------------------------------------------------------------------------------
+io_pad             0.0000            0.0000            0.0000            0.0000  (   0.00%)
+memory             0.6529        4.6869e-02        1.1438e+07            0.7112  (   0.83%)
+black_box          0.0000            0.0000            0.0000            0.0000  (   0.00%)
+clock_network  -1.1404e-01           82.3892        3.0887e+04           82.2752 (  96.00%)
+register           2.3748        1.2777e-03        5.7585e+06            2.3818  (   2.78%)
+sequential         0.0000            0.0000            0.0000            0.0000  (   0.00%)
+combinational  4.3966e-02            0.2704        1.6776e+07            0.3311  (   0.39%)
+--------------------------------------------------------------------------------------------------
+Total              2.9576 mW        82.7077 mW     3.4003e+07 pW        85.6993 mW
+1

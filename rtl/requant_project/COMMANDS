@@ -1,0 +1,8 @@
+
+COMPILE:
+
+verilator --binary --timing --trace     --top-module tb_row_requant_array     -Wall     row_requant_unit.sv     row_requant_array.sv     tb_row_requant_array.sv
+
+SIMULATION:
+./obj_dir/Vtb_row_requant_array
+

@@ -1,0 +1,68 @@
+ 
+****************************************
+Report : power
+        -net
+        -analysis_effort low
+        -nworst 20
+        -sort_mode net_switching_power
+Design : basil_linear_accel
+Version: S-2021.06-SP4
+Date   : Sun Nov  8 05:45:25 2026
+****************************************
+
+
+Library(s) Used:
+
+    sg13g2_stdcell_slow_1p08V_125C (File: <repo>/implementation/design_compiler/db/sg13g2_stdcell_slow_1p08V_125C.db)
+    RM_IHPSG13_2P_256x32_c2_bm_bist_slow_1p08V_125C (File: <repo>/implementation/design_compiler/db/RM_IHPSG13_2P_256x32_c2_bm_bist_slow_1p08V_125C.db)
+
+
+Operating Conditions: sg13g2_stdcell_slow_1p08V_125C   Library: sg13g2_stdcell_slow_1p08V_125C
+Wire Load Model Mode: top
+
+Design        Wire Load Model            Library
+------------------------------------------------
+basil_linear_accel     10k               sg13g2_stdcell_slow_1p08V_125C
+
+
+Global Operating Voltage = 1.08 
+Power-specific unit information :
+    Voltage Units = 1V
+    Capacitance Units = 1.000000pf
+    Time Units = 1ns
+    Dynamic Power Units = 1mW    (derived from V,C,T units)
+    Leakage Power Units = 1pW
+
+
+
+  Attributes
+  ----------
+      a  -  Switching activity information annotated on net
+      d  -  Default switching activity information on net
+
+                             Total      Static   Toggle   Switching
+Net                          Net Load   Prob.    Rate     Power      Attrs
+--------------------------------------------------------------------------------
+ct_clk                       1005.683   0.246    0.1642     96.2906  
+reg_rsp_o[rdata][9]            0.266    0.864    0.0133      0.0021  
+n2511                          0.088    0.500    0.0167      0.0009  d
+n2518                          0.087    0.500    0.0167      0.0008  d
+n2512                          0.087    0.500    0.0167      0.0008  d
+n2513                          0.087    0.500    0.0167      0.0008  d
+n2514                          0.087    0.500    0.0167      0.0008  d
+n2515                          0.087    0.500    0.0167      0.0008  d
+n2516                          0.087    0.500    0.0167      0.0008  d
+n2517                          0.087    0.500    0.0167      0.0008  d
+n2519                          0.087    0.500    0.0167      0.0008  d
+n2520                          0.087    0.500    0.0167      0.0008  d
+n2521                          0.087    0.500    0.0167      0.0008  d
+n2522                          0.087    0.500    0.0167      0.0008  d
+n2523                          0.087    0.500    0.0167      0.0008  d
+n2524                          0.087    0.500    0.0167      0.0008  d
+n2525                          0.087    0.500    0.0167      0.0008  d
+n2526                          0.087    0.500    0.0167      0.0008  d
+n2475                          0.073    0.500    0.0167      0.0007  d
+n2476                          0.073    0.500    0.0167      0.0007  d
+--------------------------------------------------------------------------------
+Total (20 nets)                                             96.3077 mW
+1

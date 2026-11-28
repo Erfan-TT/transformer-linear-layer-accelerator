@@ -1,0 +1,9 @@
+period_ns,freq_MHz,slack_ns,met,cell_area_um2,macro_area_um2,logic_area_um2,leaf_cells,seq_cells,startpoint,endpoint
+10.0,100,0.00,yes,1563608.537796,1155199.500000,408409,32070,2548,u_controller/col_cnt_q_reg[0],u_compute_tree/row_requant_array_i/gen_row_unit[3].i_row_requant_unit/pack_q_reg[24]
+9.0,111,0.00,yes,1566390.806681,1155199.500000,411191,32357,2548,u_controller/col_cnt_q_reg[0],u_compute_tree/row_requant_array_i/gen_row_unit[1].i_row_requant_unit/pack_q_reg[25]
+8.0,125,0.00,yes,1571247.955409,1155199.500000,416048,33009,2548,u_compute_tree/g_col[3].g_delayed.w_q_reg[2][17],u_compute_tree/g_col[3].g_row[3].PE_i/S_reg[9]
+7.0,143,0.00,yes,1584164.215208,1155199.500000,428965,34538,2548,u_compute_tree/g_col[1].g_delayed.w_q_reg[0][14],u_compute_tree/g_col[1].g_row[2].PE_i/S_reg[8]
+6.5,154,0.00,yes,1604220.214224,1155199.500000,449021,36793,2548,u_controller/col_cnt_q_reg[1],u_compute_tree/row_requant_array_i/gen_row_unit[3].i_row_requant_unit/pack_q_reg[24]
+6.0,167,-0.23,no,1624121.800883,1155199.500000,468922,38001,2548,u_sram/GEN_SRAM[2].u_bank/GEN_DEPTH[0].GEN_WIDTH[2].u_sram,obi_rsp_o[rdata][10]
+5.5,182,-0.73,no,1623790.257203,1155199.500000,468591,37617,2548,u_sram/GEN_SRAM[2].u_bank/GEN_DEPTH[0].GEN_WIDTH[2].u_sram,obi_rsp_o[rdata][0]
+5.0,200,-1.23,no,1628767.269369,1155199.500000,473568,38265,2548,u_sram/GEN_SRAM[2].u_bank/GEN_DEPTH[0].GEN_WIDTH[2].u_sram,obi_rsp_o[rdata][8]

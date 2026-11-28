@@ -1,0 +1,61 @@
+ 
+****************************************
+Report : area
+Design : basil_linear_accel
+Version: S-2021.06-SP4
+Date   : Sun Nov  8 06:27:28 2026
+****************************************
+
+Library(s) Used:
+
+    sg13g2_stdcell_slow_1p08V_125C (File: <repo>/implementation/design_compiler/db/sg13g2_stdcell_slow_1p08V_125C.db)
+    RM_IHPSG13_2P_256x32_c2_bm_bist_slow_1p08V_125C (File: <repo>/implementation/design_compiler/db/RM_IHPSG13_2P_256x32_c2_bm_bist_slow_1p08V_125C.db)
+
+Number of ports:                          673
+Number of nets:                         38817
+Number of cells:                        37634
+Number of combinational cells:          35069
+Number of sequential cells:              2536
+Number of macros/black boxes:              12
+Number of buf/inv:                       6887
+Number of references:                      52
+
+Combinational area:             344202.750735
+Buf/Inv area:                    49257.331372
+Noncombinational area:          124388.006468
+Macro/Black Box area:          1155199.500000
+Net Interconnect area:          550430.019072
+
+Total cell area:               1623790.257203
+Total area:                    2174220.276275
+
+Hierarchical area distribution
+------------------------------
+
+                                  Global cell area                  Local cell area
+                                  ---------------------  -------------------------------------- 
+Hierarchical cell                 Absolute      Percent  Combi-       Noncombi-    Black-
+                                  Total         Total    national     national     boxes         Design
+--------------------------------  ------------  -------  -----------  -----------  ------------  --------------------------------------------------------------------
+basil_linear_accel                1623790.2572    100.0   17990.8721    7248.5280  1155199.5000  basil_linear_accel
+clk_gate_u_reg_top/u_ctrl_clear/q_reg      30.8448     0.0      0.0000     30.8448       0.0000  SNPS_CLOCK_GATE_HIGH_basil_linear_accel_1
+clk_gate_u_sram/GEN_SRAM[1].b_read_q_reg      30.8448     0.0      0.0000     30.8448       0.0000 SNPS_CLOCK_GATE_HIGH_basil_linear_accel_0
+u_compute_tree                     442919.5299     27.3  326211.8786  116645.9616        0.0000  compute_tree_ROW_PE4_COL_PE4_IN_W8_NUM_MUL4_ACC_W32_SHIFT_W5
+u_compute_tree/row_requant_array_i/gen_row_unit[2].i_row_requant_unit/clk_gate_pack_q_reg      30.8448     0.0      0.0000     30.8448       0.0000 SNPS_CLOCK_GATE_HIGH_row_requant_unit_00000020_00000005_00000004_0_1
+u_compute_tree/row_requant_array_i/gen_row_unit[2].i_row_requant_unit/clk_gate_pack_q_reg_0      30.8448     0.0      0.0000     30.8448       0.0000 SNPS_CLOCK_GATE_HIGH_row_requant_unit_00000020_00000005_00000004_0_2
+u_controller/clk_gate_k_cnt_q_reg      30.8448      0.0       0.0000      30.8448        0.0000  SNPS_CLOCK_GATE_HIGH_controller_ROW_PE4_COL_PE4_NUM_MUL4_OFFSET_W8_1
+u_controller/clk_gate_k_last_q_reg      30.8448     0.0       0.0000      30.8448        0.0000  SNPS_CLOCK_GATE_HIGH_controller_ROW_PE4_COL_PE4_NUM_MUL4_OFFSET_W8_2
+u_controller/clk_gate_state_q_reg      30.8448      0.0       0.0000      30.8448        0.0000  SNPS_CLOCK_GATE_HIGH_controller_ROW_PE4_COL_PE4_NUM_MUL4_OFFSET_W8_0
+u_reg_top/u_dimension_c/clk_gate_q_reg      30.8448     0.0      0.0000     30.8448       0.0000 SNPS_CLOCK_GATE_HIGH_prim_subreg_8_WO_00_1_1
+u_reg_top/u_dst_c_offset_address/clk_gate_q_reg      30.8448     0.0      0.0000     30.8448       0.0000 SNPS_CLOCK_GATE_HIGH_prim_subreg_16_WO_0000_0_1
+u_reg_top/u_rq_shift/clk_gate_q_reg      30.8448     0.0      0.0000      30.8448        0.0000  SNPS_CLOCK_GATE_HIGH_prim_subreg_8_WO_00_0
+u_reg_top/u_src_a_offset_address/clk_gate_q_reg      30.8448     0.0      0.0000     30.8448       0.0000 SNPS_CLOCK_GATE_HIGH_prim_subreg_16_WO_0000_0_3
+u_reg_top/u_src_b_offset_address/clk_gate_q_reg      30.8448     0.0      0.0000     30.8448       0.0000 SNPS_CLOCK_GATE_HIGH_prim_subreg_16_WO_0000_0_2
+u_reg_top/u_src_bias_offset_address/clk_gate_q_reg      30.8448     0.0      0.0000     30.8448       0.0000 SNPS_CLOCK_GATE_HIGH_prim_subreg_16_WO_0000_0_0
+u_sram/GEN_SRAM[0].u_bank/clk_gate_a_lane_q_reg      30.8448     0.0      0.0000     30.8448       0.0000 SNPS_CLOCK_GATE_HIGH_sram_bank_DATA_WIDTH128_NUM_WORDS256_1_1
+u_sram/GEN_SRAM[1].u_bank/clk_gate_a_lane_q_reg      30.8448     0.0      0.0000     30.8448       0.0000 SNPS_CLOCK_GATE_HIGH_sram_bank_DATA_WIDTH128_NUM_WORDS256_1_0
+u_sram/GEN_SRAM[2].u_bank/clk_gate_a_lane_q_reg      30.8448     0.0      0.0000     30.8448       0.0000 SNPS_CLOCK_GATE_HIGH_sram_bank_DATA_WIDTH128_NUM_WORDS256_0
+--------------------------------  ------------  -------  -----------  -----------  ------------  --------------------------------------------------------------------
+Total                                                    344202.7507  124388.0065  1155199.5000
+
+1

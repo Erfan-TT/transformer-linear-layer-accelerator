@@ -1,0 +1,159 @@
+// CSR map of basil_linear_accel (reggen / regtool format).
+// `make regs` generates rtl/<name>_reg_pkg.sv, rtl/<name>_reg_top.sv and the
+// C header sw/<name>_regs.h.
+//
+// Control and status only: operands and results move through the local SRAM
+// over OBI, never through these registers.
+
+{ name: "basil_linear_accel"
+  clock_primary: "clk_i"
+  reset_primary: "rst_ni"
+  bus_interfaces: [
+    { protocol: "reg_iface", direction: "device" }
+  ]
+  regwidth: 32
+  registers: [
+    { name:     "CTRL"
+      desc:     "Control register, Control start of the operation and clear status register."
+      swaccess: "wo"
+      resval:   "0"
+      hwaccess: "hro"
+      hwqe:     "true"
+      
+      fields: [
+        { bits: "0", name: "START"
+          desc: "Write 1 to start processing. Ignored while BUSY."
+        },
+        { bits: "1", name: "CLEAR"
+          desc: "Write 1 to clear status register."
+        },
+        { bits: "2", name: "RESET"
+          desc: "Write 1 to reset the accelerator and go to init state."
+        }
+      ]
+    },
+    // Named CFG, not CONFIG: reggen uses the register name as a struct
+    // member (reg2hw.<name>) and `config` is a reserved word in SystemVerilog.
+    { name:     "CFG"
+      desc:     "Configuration register selects operation mode and how output is written."
+      swaccess: "wo"
+      resval:   "0"
+      hwaccess: "hro"
+      fields: [
+        { bits: "0", name: "REQUANT_EN"
+          desc: "Write 1 to enable requantization after matmul acuummulation."
+        },
+        { bits: "1", name: "BIAS_EN"
+          desc: "Write 1 to enable bias addition to the matmul."
+        },
+        { bits: "2", name: "TRANSPOSE_OUTPUT"
+          desc: "Write 1 to store output in transposed mode."
+        },
+      ]
+    },
+    { name:     "STATUS"
+      desc:     "Status register. BUSY = XXX1, DONE = XX1X, READY = X1XX, ERROR = 1XXX."
+      swaccess: "ro"
+      hwaccess: "hwo"
+      hwext:     "true"
+      fields: [
+        { bits: "0", name: "BUSY"
+          desc: "Write 1 when the accelerator is processing operands."
+        },
+        { bits: "1", name: "DONE"
+          desc: "Write 1 when the accelerator has a new result."
+        },
+        { bits: "2", name: "READY"
+          desc: "Write 1 when the accelerator can accept a new operation."
+        },
+        { bits: "3", name: "ERROR"
+          desc: "Write 1 when an error occurs in the accelerator."
+        }
+      ]
+    },    
+    { name:     "DIMENSION"
+      desc:     "Dimension specification for the input and output operands with a cieling defined by the accelerator size."
+      swaccess: "wo"
+      resval:   "0"
+      hwaccess: "hro"
+      fields: [
+        { bits: "7:0", name: "R"
+          desc: "Result matrix row size, max set by the core max capacity basil_kinear_accel_pkg::R_max."
+        },
+        { bits: "15:8", name: "C"
+          desc: "Result matrix column size, max set by the core max capacity basil_kinear_accel_pkg::C_max."
+        },
+        { bits: "23:16", name: "K"
+          desc: "Inner dimension of the matrix multiplication, max set by the core max capacity basil_kinear_accel_pkg::K_max."
+        }
+      ]
+    },    
+    { name:     "SRC_A_OFFSET"
+      desc:     "Specify memory offset for the first operand with which memory bank it is residing in."
+      swaccess: "wo"
+      resval:   "0"
+      hwaccess: "hro"
+      fields: [
+        { bits: "15:0", name: "ADDRESS"
+          desc: "Local address in the specified SRAM bank of the first operand."
+        },
+        { bits: "17:16", name: "SRAM_ID"
+          desc: "Specify which SRAM the input is in."
+        }
+      ]
+    },    
+    { name:     "SRC_B_OFFSET"
+      desc:     "Specify memory offset for the second operand with which memory bank it is residing in."
+      swaccess: "wo"
+      resval:   "0"
+      hwaccess: "hro"
+      fields: [
+        { bits: "15:0", name: "ADDRESS"
+          desc: "Local address in the specified SRAM bank of the second operand."
+        },
+        { bits: "17:16", name: "SRAM_ID"
+          desc: "Specify which SRAM the input is in."
+        }
+      ]
+    },    
+    { name:     "DST_C_OFFSET"
+      desc:     "Specify memory offset for the output matrix with which memory bank it will reside in."
+      swaccess: "wo"
+      resval:   "0"
+      hwaccess: "hro"
+      fields: [
+        { bits: "15:0", name: "ADDRESS"
+          desc: "Local address in the specified SRAM bank of the output matrix."
+        },
+        { bits: "17:16", name: "SRAM_ID"
+          desc: "Specify which SRAM the output will be stored in."
+        }
+      ]
+    },    
+    { name:     "SRC_BIAS_OFFSET"
+      desc:     "Specify memory offset for the bias vector with which memory bank it will resides in."
+      swaccess: "wo"
+      resval:   "0"
+      hwaccess: "hro"
+      fields: [
+        { bits: "15:0", name: "ADDRESS"
+          desc: "Local address in the specified SRAM bank of the bias vector."
+        },
+        { bits: "17:16", name: "SRAM_ID"
+          desc: "Specify which SRAM the output will be stored in."
+        }
+      ]
+    },    
+    { name:     "RQ_SHIFT"
+      desc:     "Shift value for requantization."
+      swaccess: "wo"
+      resval:   "0"
+      hwaccess: "hro"
+      fields: [
+        { bits: "7:0", name: "DISTANCE"
+          desc: "Shift distance used when requantizing."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+core 2289.60 x 971.46 um = 2.224 mm2, 2 rows of macros per side
+logic band y 328.86 .. 642.60 (313.74 um)
+macros 1.155 mm2; std-cell density 0.60 in the band, 0.40 over all free area
+  bank0 lane0  top row 0 col 0  at (   40.32,   642.60) R0
+  bank0 lane1  top row 0 col 1  at (  793.44,   642.60) R0
+  bank0 lane2  top row 0 col 2  at ( 1546.56,   642.60) R0
+  bank0 lane3  top row 1 col 0  at (   40.32,   831.60) R0
+  bank1 lane0  bot row 0 col 0  at (   40.32,   189.00) MX
+  bank1 lane1  bot row 0 col 1  at (  793.44,   189.00) MX
+  bank1 lane2  bot row 0 col 2  at ( 1546.56,   189.00) MX
+  bank1 lane3  bot row 1 col 0  at (   40.32,     0.00) MX
+  bank2 lane0  top row 1 col 1  at (  793.44,   831.60) R0
+  bank2 lane1  top row 1 col 2  at ( 1546.56,   831.60) R0
+  bank2 lane2  bot row 1 col 1  at (  793.44,     0.00) MX
+  bank2 lane3  bot row 1 col 2  at ( 1546.56,     0.00) MX
+
+bank0 lane0  R0   (    55.20,    657.72)  u_sram_GEN_SRAM_0__u_bank_GEN_DEPTH_0__GEN_WIDTH_0__u_sram
+bank0 lane1  R0   (   808.32,    657.72)  u_sram_GEN_SRAM_0__u_bank_GEN_DEPTH_0__GEN_WIDTH_1__u_sram
+bank0 lane2  R0   (  1561.44,    657.72)  u_sram_GEN_SRAM_0__u_bank_GEN_DEPTH_0__GEN_WIDTH_2__u_sram
+bank0 lane3  R0   (    55.20,    846.72)  u_sram_GEN_SRAM_0__u_bank_GEN_DEPTH_0__GEN_WIDTH_3__u_sram
+bank1 lane0  MX   (    55.20,    204.12)  u_sram_GEN_SRAM_1__u_bank_GEN_DEPTH_0__GEN_WIDTH_0__u_sram
+bank1 lane1  MX   (   808.32,    204.12)  u_sram_GEN_SRAM_1__u_bank_GEN_DEPTH_0__GEN_WIDTH_1__u_sram
+bank1 lane2  MX   (  1561.44,    204.12)  u_sram_GEN_SRAM_1__u_bank_GEN_DEPTH_0__GEN_WIDTH_2__u_sram
+bank1 lane3  MX   (    55.20,     15.12)  u_sram_GEN_SRAM_1__u_bank_GEN_DEPTH_0__GEN_WIDTH_3__u_sram
+bank2 lane0  R0   (   808.32,    846.72)  u_sram_GEN_SRAM_2__u_bank_GEN_DEPTH_0__GEN_WIDTH_0__u_sram
+bank2 lane1  R0   (  1561.44,    846.72)  u_sram_GEN_SRAM_2__u_bank_GEN_DEPTH_0__GEN_WIDTH_1__u_sram
+bank2 lane2  MX   (   808.32,     15.12)  u_sram_GEN_SRAM_2__u_bank_GEN_DEPTH_0__GEN_WIDTH_2__u_sram
+bank2 lane3  MX   (  1561.44,     15.12)  u_sram_GEN_SRAM_2__u_bank_GEN_DEPTH_0__GEN_WIDTH_3__u_sram

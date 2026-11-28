@@ -1,0 +1,19 @@
+    Hinst Name                                                                               Module Name                                                          Inst Count           Total Area
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+basil_linear_accel                                                                                                                                                     34566          1584539.159
+ clk_gate_u_reg_top_u_ctrl_clear_q_reg                                                       SNPS_CLOCK_GATE_HIGH_basil_linear_accel_1                                     1               30.845
+ clk_gate_u_sram_GEN_SRAM_1__b_read_q_reg                                                    SNPS_CLOCK_GATE_HIGH_basil_linear_accel_0                                     1               30.845
+ u_compute_tree_row_requant_array_i_gen_row_unit_2__i_row_requant_unit_clk_gate_pack_q_reg   SNPS_CLOCK_GATE_HIGH_row_requant_unit_00000020_00000005_00000004_0_1          1               30.845
+ u_compute_tree_row_requant_array_i_gen_row_unit_2__i_row_requant_unit_clk_gate_pack_q_reg_0 SNPS_CLOCK_GATE_HIGH_row_requant_unit_00000020_00000005_00000004_0_2          1               30.845
+ u_controller_clk_gate_k_cnt_q_reg                                                           SNPS_CLOCK_GATE_HIGH_controller_ROW_PE4_COL_PE4_NUM_MUL4_OFFSET_W8_1          1               30.845
+ u_controller_clk_gate_k_last_q_reg                                                          SNPS_CLOCK_GATE_HIGH_controller_ROW_PE4_COL_PE4_NUM_MUL4_OFFSET_W8_2          1               30.845
+ u_controller_clk_gate_state_q_reg                                                           SNPS_CLOCK_GATE_HIGH_controller_ROW_PE4_COL_PE4_NUM_MUL4_OFFSET_W8_0          1               30.845
+ u_reg_top_u_dimension_c_clk_gate_q_reg                                                      SNPS_CLOCK_GATE_HIGH_prim_subreg_8_WO_00_1_1                                  1               30.845
+ u_reg_top_u_dst_c_offset_address_clk_gate_q_reg                                             SNPS_CLOCK_GATE_HIGH_prim_subreg_16_WO_0000_0_1                               1               30.845
+ u_reg_top_u_rq_shift_clk_gate_q_reg                                                         SNPS_CLOCK_GATE_HIGH_prim_subreg_8_WO_00_0                                    1               30.845
+ u_reg_top_u_src_a_offset_address_clk_gate_q_reg                                             SNPS_CLOCK_GATE_HIGH_prim_subreg_16_WO_0000_0_3                               1               30.845
+ u_reg_top_u_src_b_offset_address_clk_gate_q_reg                                             SNPS_CLOCK_GATE_HIGH_prim_subreg_16_WO_0000_0_2                               1               30.845
+ u_reg_top_u_src_bias_offset_address_clk_gate_q_reg                                          SNPS_CLOCK_GATE_HIGH_prim_subreg_16_WO_0000_0_0                               1               30.845
+ u_sram_GEN_SRAM_0__u_bank_clk_gate_a_lane_q_reg                                             SNPS_CLOCK_GATE_HIGH_sram_bank_DATA_WIDTH128_NUM_WORDS256_1_1                 1               30.845
+ u_sram_GEN_SRAM_1__u_bank_clk_gate_a_lane_q_reg                                             SNPS_CLOCK_GATE_HIGH_sram_bank_DATA_WIDTH128_NUM_WORDS256_1_0                 1               30.845
+ u_sram_GEN_SRAM_2__u_bank_clk_gate_a_lane_q_reg                                             SNPS_CLOCK_GATE_HIGH_sram_bank_DATA_WIDTH128_NUM_WORDS256_0                   1               30.845

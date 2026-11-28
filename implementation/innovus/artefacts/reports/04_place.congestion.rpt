@@ -1,0 +1,20 @@
+[hotspot] +------------+---------------+---------------+
+[hotspot] |            |   max hotspot | total hotspot |
+[hotspot] +------------+---------------+---------------+
+[hotspot] | normalized |         20.85 |        113.44 |
+[hotspot] +------------+---------------+---------------+
+Local HotSpot Analysis: normalized max congestion hotspot area = 20.85, normalized total congestion hotspot area = 113.44 (area is in unit of 4 std-cell row bins)
+[hotspot] top 5 congestion hotspot bounding boxes and scores of normalized hotspot
+[hotspot] +-----+-------------------------------------+---------------+
+[hotspot] | top |            hotspot bbox             | hotspot score |
+[hotspot] +-----+-------------------------------------+---------------+
+[hotspot] |  1  |  1485.30   604.80  1606.26   665.28 |       19.93   |
+[hotspot] +-----+-------------------------------------+---------------+
+[hotspot] |  2  |   759.54   665.28   820.02   786.24 |       16.52   |
+[hotspot] +-----+-------------------------------------+---------------+
+[hotspot] |  3  |   759.54   211.68   820.02   332.64 |       14.89   |
+[hotspot] +-----+-------------------------------------+---------------+
+[hotspot] |  4  |  1485.30   332.64  1576.02   393.12 |       13.25   |
+[hotspot] +-----+-------------------------------------+---------------+
+[hotspot] |  5  |  1485.30   151.20  1576.02   211.68 |       12.98   |
+[hotspot] +-----+-------------------------------------+---------------+

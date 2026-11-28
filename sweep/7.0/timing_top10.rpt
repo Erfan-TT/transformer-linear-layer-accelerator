@@ -1,0 +1,645 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 10
+Design : basil_linear_accel
+Version: S-2021.06-SP4
+Date   : Sun Nov  8 04:40:25 2026
+****************************************
+
+ # A fanout number of 1000 was used for high fanout net computations.
+
+Operating Conditions: sg13g2_stdcell_slow_1p08V_125C   Library: sg13g2_stdcell_slow_1p08V_125C
+Wire Load Model Mode: top
+
+  Startpoint: u_compute_tree/g_col[1].g_delayed.w_q_reg[0][14]
+              (rising edge-triggered flip-flop clocked by MY_CLK)
+  Endpoint: u_compute_tree/g_col[1].g_row[2].PE_i/S_reg[8]
+            (rising edge-triggered flip-flop clocked by MY_CLK)
+  Path Group: MY_CLK
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  basil_linear_accel 10k                   sg13g2_stdcell_slow_1p08V_125C
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock MY_CLK (rise edge)                                0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  u_compute_tree/g_col[1].g_delayed.w_q_reg[0][14]/CLK (sg13g2_dfrbpq_2)     0.00 #     0.00 r
+  u_compute_tree/g_col[1].g_delayed.w_q_reg[0][14]/Q (sg13g2_dfrbpq_2)     0.38     0.38 r
+  u_compute_tree/U1089/Y (sg13g2_a21oi_1)                 0.25       0.62 f
+  u_compute_tree/U1088/Y (sg13g2_inv_1)                   0.23       0.86 r
+  u_compute_tree/U4959/Y (sg13g2_inv_1)                   0.44       1.30 f
+  u_compute_tree/U15863/Y (sg13g2_a22oi_1)                0.56       1.86 r
+  u_compute_tree/U190/Y (sg13g2_inv_1)                    0.26       2.11 f
+  u_compute_tree/U15868/Y (sg13g2_a22oi_1)                0.22       2.34 r
+  u_compute_tree/U15869/Y (sg13g2_xnor2_1)                0.64       2.98 r
+  u_compute_tree/U6281/Y (sg13g2_inv_1)                   0.47       3.45 f
+  u_compute_tree/U18120/Y (sg13g2_a22oi_1)                0.28       3.73 r
+  u_compute_tree/U18134/Y (sg13g2_xnor2_1)                0.34       4.07 r
+  u_compute_tree/U18135/Y (sg13g2_xnor2_1)                0.33       4.40 r
+  u_compute_tree/U18136/Y (sg13g2_inv_1)                  0.16       4.56 f
+  u_compute_tree/U18173/Y (sg13g2_xnor2_1)                0.27       4.83 r
+  u_compute_tree/U4365/Y (sg13g2_nand2_1)                 0.26       5.09 f
+  u_compute_tree/U4904/Y (sg13g2_nand2_1)                 0.21       5.30 r
+  u_compute_tree/U18283/Y (sg13g2_xnor2_1)                0.28       5.58 r
+  u_compute_tree/U4363/Y (sg13g2_nor2_1)                  0.21       5.79 f
+  u_compute_tree/U3623/Y (sg13g2_nor2b_2)                 0.18       5.97 r
+  u_compute_tree/U5554/Y (sg13g2_xnor2_1)                 0.30       6.27 r
+  u_compute_tree/U5553/Y (sg13g2_xnor2_1)                 0.21       6.48 f
+  u_compute_tree/U18285/Y (sg13g2_o21ai_1)                0.19       6.67 r
+  u_compute_tree/g_col[1].g_row[2].PE_i/S_reg[8]/D (sg13g2_dfrbpq_1)     0.00     6.67 r
+  data arrival time                                                  6.67
+
+  clock MY_CLK (rise edge)                                7.00       7.00
+  clock network delay (ideal)                             0.00       7.00
+  clock uncertainty                                      -0.07       6.93
+  u_compute_tree/g_col[1].g_row[2].PE_i/S_reg[8]/CLK (sg13g2_dfrbpq_1)     0.00     6.93 r
+  library setup time                                     -0.26       6.67
+  data required time                                                 6.67
+  --------------------------------------------------------------------------
+  data required time                                                 6.67
+  data arrival time                                                 -6.67
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+  Startpoint: u_controller/col_cnt_q_reg[1]
+              (rising edge-triggered flip-flop clocked by MY_CLK)
+  Endpoint: u_compute_tree/row_requant_array_i/gen_row_unit[2].i_row_requant_unit/pack_q_reg[29]
+            (rising edge-triggered flip-flop clocked by MY_CLK)
+  Path Group: MY_CLK
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  basil_linear_accel 10k                   sg13g2_stdcell_slow_1p08V_125C
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock MY_CLK (rise edge)                                0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  u_controller/col_cnt_q_reg[1]/CLK (sg13g2_dfrbpq_2)     0.00       0.00 r
+  u_controller/col_cnt_q_reg[1]/Q (sg13g2_dfrbpq_2)       0.36       0.36 f
+  u_compute_tree/col_sel[1] (compute_tree_ROW_PE4_COL_PE4_IN_W8_NUM_MUL4_ACC_W32_SHIFT_W5)     0.00     0.36 f
+  u_compute_tree/U469/Y (sg13g2_nand2_2)                  0.13       0.49 r
+  u_compute_tree/U468/Y (sg13g2_inv_4)                    0.11       0.60 f
+  u_compute_tree/U4848/Y (sg13g2_inv_4)                   0.10       0.70 r
+  u_compute_tree/U1749/X (sg13g2_buf_8)                   0.20       0.89 r
+  u_compute_tree/U1152/Y (sg13g2_inv_8)                   0.10       0.99 f
+  u_compute_tree/U592/Y (sg13g2_inv_2)                    0.22       1.21 r
+  u_compute_tree/U328/Y (sg13g2_inv_2)                    0.29       1.50 f
+  u_compute_tree/U9756/Y (sg13g2_a22oi_1)                 0.22       1.72 r
+  u_compute_tree/U9758/Y (sg13g2_nand2_1)                 0.25       1.96 f
+  u_compute_tree/U9762/X (sg13g2_xor2_1)                  0.31       2.27 r
+  u_compute_tree/U1227/Y (sg13g2_nor2b_2)                 0.31       2.58 r
+  u_compute_tree/U5508/Y (sg13g2_nand2_1)                 0.17       2.75 f
+  u_compute_tree/U5507/Y (sg13g2_nor2_2)                  0.15       2.90 r
+  u_compute_tree/U616/Y (sg13g2_nand2_2)                  0.11       3.01 f
+  u_compute_tree/U1839/Y (sg13g2_nand2_2)                 0.11       3.12 r
+  u_compute_tree/U1838/Y (sg13g2_a21oi_2)                 0.17       3.29 f
+  u_compute_tree/U2085/Y (sg13g2_o21ai_1)                 0.26       3.55 r
+  u_compute_tree/U2084/Y (sg13g2_nand2_2)                 0.23       3.78 f
+  u_compute_tree/U2218/Y (sg13g2_nor2b_2)                 0.14       3.93 r
+  u_compute_tree/U2217/Y (sg13g2_inv_2)                   0.09       4.02 f
+  u_compute_tree/U1824/Y (sg13g2_nand3_1)                 0.10       4.12 r
+  u_compute_tree/U1823/Y (sg13g2_nand2_2)                 0.21       4.33 f
+  u_compute_tree/U1825/Y (sg13g2_a21oi_2)                 0.21       4.55 r
+  u_compute_tree/U2213/Y (sg13g2_inv_2)                   0.09       4.64 f
+  u_compute_tree/U2209/Y (sg13g2_a21oi_2)                 0.15       4.79 r
+  u_compute_tree/U2208/Y (sg13g2_nand2_1)                 0.17       4.96 f
+  u_compute_tree/U2206/Y (sg13g2_nand2_2)                 0.12       5.08 r
+  u_compute_tree/U839/Y (sg13g2_inv_1)                    0.10       5.18 f
+  u_compute_tree/U1844/Y (sg13g2_a21oi_2)                 0.21       5.38 r
+  u_compute_tree/U1842/Y (sg13g2_a21oi_2)                 0.20       5.59 f
+  u_compute_tree/U543/Y (sg13g2_nand2_2)                  0.09       5.68 r
+  u_compute_tree/U1291/Y (sg13g2_nand2_1)                 0.14       5.82 f
+  u_compute_tree/U2082/Y (sg13g2_nor3_2)                  0.21       6.03 r
+  u_compute_tree/U2081/Y (sg13g2_a21oi_2)                 0.18       6.21 f
+  u_compute_tree/U1274/X (sg13g2_buf_4)                   0.20       6.41 f
+  u_compute_tree/U26833/Y (sg13g2_a21oi_1)                0.16       6.57 r
+  u_compute_tree/U26834/Y (sg13g2_o21ai_1)                0.14       6.70 f
+  u_compute_tree/row_requant_array_i/gen_row_unit[2].i_row_requant_unit/pack_q_reg[29]/D (sg13g2_dfrbpq_1)     0.00     6.71 f
+  data arrival time                                                  6.71
+
+  clock MY_CLK (rise edge)                                7.00       7.00
+  clock network delay (ideal)                             0.00       7.00
+  clock uncertainty                                      -0.07       6.93
+  u_compute_tree/row_requant_array_i/gen_row_unit[2].i_row_requant_unit/pack_q_reg[29]/CLK (sg13g2_dfrbpq_1)     0.00     6.93 r
+  library setup time                                     -0.22       6.71
+  data required time                                                 6.71
+  --------------------------------------------------------------------------
+  data required time                                                 6.71
+  data arrival time                                                 -6.71
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+  Startpoint: u_controller/col_cnt_q_reg[1]
+              (rising edge-triggered flip-flop clocked by MY_CLK)
+  Endpoint: u_compute_tree/row_requant_array_i/gen_row_unit[2].i_row_requant_unit/pack_q_reg[26]
+            (rising edge-triggered flip-flop clocked by MY_CLK)
+  Path Group: MY_CLK
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  basil_linear_accel 10k                   sg13g2_stdcell_slow_1p08V_125C
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock MY_CLK (rise edge)                                0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  u_controller/col_cnt_q_reg[1]/CLK (sg13g2_dfrbpq_2)     0.00       0.00 r
+  u_controller/col_cnt_q_reg[1]/Q (sg13g2_dfrbpq_2)       0.36       0.36 f
+  u_compute_tree/col_sel[1] (compute_tree_ROW_PE4_COL_PE4_IN_W8_NUM_MUL4_ACC_W32_SHIFT_W5)     0.00     0.36 f
+  u_compute_tree/U469/Y (sg13g2_nand2_2)                  0.13       0.49 r
+  u_compute_tree/U468/Y (sg13g2_inv_4)                    0.11       0.60 f
+  u_compute_tree/U4848/Y (sg13g2_inv_4)                   0.10       0.70 r
+  u_compute_tree/U1749/X (sg13g2_buf_8)                   0.20       0.89 r
+  u_compute_tree/U1152/Y (sg13g2_inv_8)                   0.10       0.99 f
+  u_compute_tree/U592/Y (sg13g2_inv_2)                    0.22       1.21 r
+  u_compute_tree/U328/Y (sg13g2_inv_2)                    0.29       1.50 f
+  u_compute_tree/U9756/Y (sg13g2_a22oi_1)                 0.22       1.72 r
+  u_compute_tree/U9758/Y (sg13g2_nand2_1)                 0.25       1.96 f
+  u_compute_tree/U9762/X (sg13g2_xor2_1)                  0.31       2.27 r
+  u_compute_tree/U1227/Y (sg13g2_nor2b_2)                 0.31       2.58 r
+  u_compute_tree/U5508/Y (sg13g2_nand2_1)                 0.17       2.75 f
+  u_compute_tree/U5507/Y (sg13g2_nor2_2)                  0.15       2.90 r
+  u_compute_tree/U616/Y (sg13g2_nand2_2)                  0.11       3.01 f
+  u_compute_tree/U1839/Y (sg13g2_nand2_2)                 0.11       3.12 r
+  u_compute_tree/U1838/Y (sg13g2_a21oi_2)                 0.17       3.29 f
+  u_compute_tree/U2085/Y (sg13g2_o21ai_1)                 0.26       3.55 r
+  u_compute_tree/U2084/Y (sg13g2_nand2_2)                 0.23       3.78 f
+  u_compute_tree/U2218/Y (sg13g2_nor2b_2)                 0.14       3.93 r
+  u_compute_tree/U2217/Y (sg13g2_inv_2)                   0.09       4.02 f
+  u_compute_tree/U1824/Y (sg13g2_nand3_1)                 0.10       4.12 r
+  u_compute_tree/U1823/Y (sg13g2_nand2_2)                 0.21       4.33 f
+  u_compute_tree/U1825/Y (sg13g2_a21oi_2)                 0.21       4.55 r
+  u_compute_tree/U2213/Y (sg13g2_inv_2)                   0.09       4.64 f
+  u_compute_tree/U2209/Y (sg13g2_a21oi_2)                 0.15       4.79 r
+  u_compute_tree/U2208/Y (sg13g2_nand2_1)                 0.17       4.96 f
+  u_compute_tree/U2206/Y (sg13g2_nand2_2)                 0.12       5.08 r
+  u_compute_tree/U839/Y (sg13g2_inv_1)                    0.10       5.18 f
+  u_compute_tree/U1844/Y (sg13g2_a21oi_2)                 0.21       5.38 r
+  u_compute_tree/U1842/Y (sg13g2_a21oi_2)                 0.20       5.59 f
+  u_compute_tree/U543/Y (sg13g2_nand2_2)                  0.09       5.68 r
+  u_compute_tree/U1291/Y (sg13g2_nand2_1)                 0.14       5.82 f
+  u_compute_tree/U2082/Y (sg13g2_nor3_2)                  0.21       6.03 r
+  u_compute_tree/U2081/Y (sg13g2_a21oi_2)                 0.18       6.21 f
+  u_compute_tree/U1274/X (sg13g2_buf_4)                   0.20       6.41 f
+  u_compute_tree/U26808/Y (sg13g2_a21oi_1)                0.16       6.57 r
+  u_compute_tree/U26809/Y (sg13g2_o21ai_1)                0.13       6.70 f
+  u_compute_tree/row_requant_array_i/gen_row_unit[2].i_row_requant_unit/pack_q_reg[26]/D (sg13g2_dfrbpq_1)     0.00     6.70 f
+  data arrival time                                                  6.70
+
+  clock MY_CLK (rise edge)                                7.00       7.00
+  clock network delay (ideal)                             0.00       7.00
+  clock uncertainty                                      -0.07       6.93
+  u_compute_tree/row_requant_array_i/gen_row_unit[2].i_row_requant_unit/pack_q_reg[26]/CLK (sg13g2_dfrbpq_1)     0.00     6.93 r
+  library setup time                                     -0.23       6.70
+  data required time                                                 6.70
+  --------------------------------------------------------------------------
+  data required time                                                 6.70
+  data arrival time                                                 -6.70
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+  Startpoint: u_compute_tree/g_col[3].g_delayed.w_q_reg[2][2]
+              (rising edge-triggered flip-flop clocked by MY_CLK)
+  Endpoint: u_compute_tree/g_col[3].g_row[3].PE_i/S_reg[6]
+            (rising edge-triggered flip-flop clocked by MY_CLK)
+  Path Group: MY_CLK
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  basil_linear_accel 10k                   sg13g2_stdcell_slow_1p08V_125C
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock MY_CLK (rise edge)                                0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  u_compute_tree/g_col[3].g_delayed.w_q_reg[2][2]/CLK (sg13g2_dfrbpq_2)     0.00 #     0.00 r
+  u_compute_tree/g_col[3].g_delayed.w_q_reg[2][2]/Q (sg13g2_dfrbpq_2)     0.33     0.33 f
+  u_compute_tree/U1797/Y (sg13g2_inv_2)                   0.09       0.43 r
+  u_compute_tree/U306/X (sg13g2_and2_1)                   0.21       0.64 r
+  u_compute_tree/U3898/Y (sg13g2_nand2_1)                 0.28       0.92 f
+  u_compute_tree/U5691/Y (sg13g2_nand2_2)                 0.15       1.07 r
+  u_compute_tree/U1159/Y (sg13g2_inv_4)                   0.10       1.16 f
+  u_compute_tree/U1167/Y (sg13g2_inv_1)                   0.32       1.48 r
+  u_compute_tree/U25864/Y (sg13g2_a22oi_1)                0.24       1.72 f
+  u_compute_tree/U25865/Y (sg13g2_xnor2_1)                0.32       2.04 r
+  u_compute_tree/U25866/X (sg13g2_xor2_1)                 0.37       2.41 r
+  u_compute_tree/U1224/Y (sg13g2_nand2_1)                 0.26       2.67 f
+  u_compute_tree/U25983/Y (sg13g2_nand2_1)                0.21       2.88 r
+  u_compute_tree/U25984/X (sg13g2_xor2_1)                 0.34       3.21 r
+  u_compute_tree/U3043/X (sg13g2_or2_1)                   0.21       3.43 r
+  u_compute_tree/U873/Y (sg13g2_nand2_1)                  0.20       3.63 f
+  u_compute_tree/U3039/X (sg13g2_xor2_1)                  0.33       3.96 r
+  u_compute_tree/U3038/Y (sg13g2_xnor2_1)                 0.36       4.31 r
+  u_compute_tree/U25989/X (sg13g2_xor2_1)                 0.36       4.68 r
+  u_compute_tree/U25997/Y (sg13g2_nand2_1)                0.25       4.92 f
+  u_compute_tree/U26022/Y (sg13g2_nand2_1)                0.21       5.13 r
+  u_compute_tree/U26023/Y (sg13g2_xnor2_1)                0.23       5.36 f
+  u_compute_tree/U997/Y (sg13g2_nor2_1)                   0.27       5.63 r
+  u_compute_tree/U26024/X (sg13g2_a21o_1)                 0.26       5.89 r
+  u_compute_tree/U26026/X (sg13g2_xor2_1)                 0.35       6.24 r
+  u_compute_tree/U26112/X (sg13g2_xor2_1)                 0.30       6.54 r
+  u_compute_tree/U26113/Y (sg13g2_o21ai_1)                0.15       6.69 f
+  u_compute_tree/g_col[3].g_row[3].PE_i/S_reg[6]/D (sg13g2_dfrbpq_1)     0.00     6.69 f
+  data arrival time                                                  6.69
+
+  clock MY_CLK (rise edge)                                7.00       7.00
+  clock network delay (ideal)                             0.00       7.00
+  clock uncertainty                                      -0.07       6.93
+  u_compute_tree/g_col[3].g_row[3].PE_i/S_reg[6]/CLK (sg13g2_dfrbpq_1)     0.00     6.93 r
+  library setup time                                     -0.24       6.69
+  data required time                                                 6.69
+  --------------------------------------------------------------------------
+  data required time                                                 6.69
+  data arrival time                                                 -6.69
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+  Startpoint: u_compute_tree/in_w_reg[0][9]
+              (rising edge-triggered flip-flop clocked by MY_CLK)
+  Endpoint: u_compute_tree/g_col[0].g_row[3].PE_i/S_reg[9]
+            (rising edge-triggered flip-flop clocked by MY_CLK)
+  Path Group: MY_CLK
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  basil_linear_accel 10k                   sg13g2_stdcell_slow_1p08V_125C
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock MY_CLK (rise edge)                                0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  u_compute_tree/in_w_reg[0][9]/CLK (sg13g2_dfrbpq_1)     0.00 #     0.00 r
+  u_compute_tree/in_w_reg[0][9]/Q (sg13g2_dfrbpq_1)       0.35       0.35 r
+  u_compute_tree/U6762/Y (sg13g2_inv_4)                   0.17       0.52 f
+  u_compute_tree/U5305/Y (sg13g2_inv_4)                   0.14       0.66 r
+  u_compute_tree/U6799/Y (sg13g2_nand2_1)                 0.14       0.80 f
+  u_compute_tree/U6800/Y (sg13g2_a22oi_1)                 0.34       1.14 r
+  u_compute_tree/U1687/X (sg13g2_buf_2)                   0.33       1.47 r
+  u_compute_tree/U1242/X (sg13g2_buf_4)                   0.27       1.74 r
+  u_compute_tree/U12163/Y (sg13g2_a22oi_1)                0.27       2.01 f
+  u_compute_tree/U12259/X (sg13g2_xor2_1)                 0.35       2.36 r
+  u_compute_tree/U12261/Y (sg13g2_a22oi_1)                0.22       2.58 f
+  u_compute_tree/U12262/Y (sg13g2_o21ai_1)                0.13       2.72 r
+  u_compute_tree/U12263/Y (sg13g2_o21ai_1)                0.23       2.95 f
+  u_compute_tree/U5637/Y (sg13g2_inv_1)                   0.14       3.10 r
+  u_compute_tree/U5636/Y (sg13g2_xnor2_1)                 0.28       3.38 r
+  u_compute_tree/U4562/X (sg13g2_xor2_1)                  0.39       3.76 r
+  u_compute_tree/U12268/Y (sg13g2_nor2b_2)                0.15       3.91 f
+  u_compute_tree/U1982/Y (sg13g2_inv_1)                   0.09       4.01 r
+  u_compute_tree/U1202/Y (sg13g2_nand2_1)                 0.20       4.21 f
+  u_compute_tree/U1981/X (sg13g2_xor2_1)                  0.26       4.47 f
+  u_compute_tree/U947/Y (sg13g2_nor2_1)                   0.29       4.77 r
+  u_compute_tree/U12299/X (sg13g2_a21o_1)                 0.27       5.04 r
+  u_compute_tree/U5632/Y (sg13g2_nor2_2)                  0.12       5.16 f
+  u_compute_tree/U5631/Y (sg13g2_nor2_2)                  0.17       5.33 r
+  u_compute_tree/U5630/Y (sg13g2_xnor2_1)                 0.29       5.63 r
+  u_compute_tree/U5629/X (sg13g2_or2_1)                   0.23       5.86 r
+  u_compute_tree/U14457/Y (sg13g2_nand2_2)                0.13       5.99 f
+  u_compute_tree/U14458/X (sg13g2_xor2_1)                 0.28       6.27 r
+  u_compute_tree/U14459/Y (sg13g2_xnor2_1)                0.21       6.48 f
+  u_compute_tree/U14460/Y (sg13g2_o21ai_1)                0.18       6.67 r
+  u_compute_tree/g_col[0].g_row[3].PE_i/S_reg[9]/D (sg13g2_dfrbpq_1)     0.00     6.67 r
+  data arrival time                                                  6.67
+
+  clock MY_CLK (rise edge)                                7.00       7.00
+  clock network delay (ideal)                             0.00       7.00
+  clock uncertainty                                      -0.07       6.93
+  u_compute_tree/g_col[0].g_row[3].PE_i/S_reg[9]/CLK (sg13g2_dfrbpq_1)     0.00     6.93 r
+  library setup time                                     -0.26       6.67
+  data required time                                                 6.67
+  --------------------------------------------------------------------------
+  data required time                                                 6.67
+  data arrival time                                                 -6.67
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+  Startpoint: u_controller/col_cnt_q_reg[0]
+              (rising edge-triggered flip-flop clocked by MY_CLK)
+  Endpoint: u_compute_tree/row_requant_array_i/gen_row_unit[1].i_row_requant_unit/pack_q_reg[25]
+            (rising edge-triggered flip-flop clocked by MY_CLK)
+  Path Group: MY_CLK
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  basil_linear_accel 10k                   sg13g2_stdcell_slow_1p08V_125C
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock MY_CLK (rise edge)                                0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  u_controller/col_cnt_q_reg[0]/CLK (sg13g2_dfrbpq_2)     0.00       0.00 r
+  u_controller/col_cnt_q_reg[0]/Q (sg13g2_dfrbpq_2)       0.37       0.37 r
+  u_compute_tree/col_sel[0] (compute_tree_ROW_PE4_COL_PE4_IN_W8_NUM_MUL4_ACC_W32_SHIFT_W5)     0.00     0.37 r
+  u_compute_tree/U6143/Y (sg13g2_inv_2)                   0.09       0.47 f
+  u_compute_tree/U6439/Y (sg13g2_nor2_2)                  0.12       0.59 r
+  u_compute_tree/U6440/X (sg13g2_buf_8)                   0.17       0.76 r
+  u_compute_tree/U4850/X (sg13g2_buf_8)                   0.16       0.92 r
+  u_compute_tree/U374/X (sg13g2_buf_4)                    0.23       1.15 r
+  u_compute_tree/U1153/X (sg13g2_buf_1)                   0.39       1.54 r
+  u_compute_tree/U7782/Y (sg13g2_a22oi_1)                 0.22       1.76 f
+  u_compute_tree/U7784/Y (sg13g2_nand2_1)                 0.25       2.01 r
+  u_compute_tree/U7816/Y (sg13g2_nor2_2)                  0.16       2.18 f
+  u_compute_tree/U7819/Y (sg13g2_nor3_1)                  0.29       2.46 r
+  u_compute_tree/U7820/Y (sg13g2_nand2_2)                 0.21       2.67 f
+  u_compute_tree/U2575/Y (sg13g2_nand2_2)                 0.11       2.78 r
+  u_compute_tree/U1509/X (sg13g2_and2_1)                  0.19       2.97 r
+  u_compute_tree/U522/Y (sg13g2_nand2_2)                  0.11       3.08 f
+  u_compute_tree/U2215/Y (sg13g2_nand2_2)                 0.12       3.20 r
+  u_compute_tree/U2214/Y (sg13g2_nand2_2)                 0.16       3.35 f
+  u_compute_tree/U10279/Y (sg13g2_nand2_2)                0.09       3.45 r
+  u_compute_tree/U2232/Y (sg13g2_nand2_2)                 0.17       3.62 f
+  u_compute_tree/U26843/X (sg13g2_or2_1)                  0.24       3.85 f
+  u_compute_tree/U26844/Y (sg13g2_nand2_2)                0.16       4.01 r
+  u_compute_tree/U26934/Y (sg13g2_nor2_1)                 0.11       4.13 f
+  u_compute_tree/U26935/Y (sg13g2_a21oi_1)                0.16       4.29 r
+  u_compute_tree/U152/Y (sg13g2_nor2b_1)                  0.26       4.55 r
+  u_compute_tree/U5971/Y (sg13g2_nand2_2)                 0.20       4.76 f
+  u_compute_tree/U3542/Y (sg13g2_nor2_2)                  0.15       4.90 r
+  u_compute_tree/U5773/Y (sg13g2_nor2_2)                  0.14       5.04 f
+  u_compute_tree/U27050/Y (sg13g2_o21ai_1)                0.32       5.36 r
+  u_compute_tree/U2205/X (sg13g2_and2_1)                  0.27       5.63 r
+  u_compute_tree/U2204/Y (sg13g2_nand2b_2)                0.09       5.72 f
+  u_compute_tree/U1175/Y (sg13g2_nor2_1)                  0.17       5.89 r
+  u_compute_tree/U528/Y (sg13g2_a21oi_2)                  0.15       6.04 f
+  u_compute_tree/U5650/Y (sg13g2_a21oi_2)                 0.12       6.16 r
+  u_compute_tree/U1280/X (sg13g2_and2_2)                  0.22       6.38 r
+  u_compute_tree/U1278/Y (sg13g2_inv_4)                   0.12       6.49 f
+  u_compute_tree/U6102/Y (sg13g2_o21ai_1)                 0.18       6.68 r
+  u_compute_tree/row_requant_array_i/gen_row_unit[1].i_row_requant_unit/pack_q_reg[25]/D (sg13g2_dfrbpq_1)     0.00     6.68 r
+  data arrival time                                                  6.68
+
+  clock MY_CLK (rise edge)                                7.00       7.00
+  clock network delay (ideal)                             0.00       7.00
+  clock uncertainty                                      -0.07       6.93
+  u_compute_tree/row_requant_array_i/gen_row_unit[1].i_row_requant_unit/pack_q_reg[25]/CLK (sg13g2_dfrbpq_1)     0.00     6.93 r
+  library setup time                                     -0.25       6.68
+  data required time                                                 6.68
+  --------------------------------------------------------------------------
+  data required time                                                 6.68
+  data arrival time                                                 -6.68
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+  Startpoint: u_controller/col_cnt_q_reg[1]
+              (rising edge-triggered flip-flop clocked by MY_CLK)
+  Endpoint: u_compute_tree/row_requant_array_i/gen_row_unit[2].i_row_requant_unit/pack_q_reg[27]
+            (rising edge-triggered flip-flop clocked by MY_CLK)
+  Path Group: MY_CLK
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  basil_linear_accel 10k                   sg13g2_stdcell_slow_1p08V_125C
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock MY_CLK (rise edge)                                0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  u_controller/col_cnt_q_reg[1]/CLK (sg13g2_dfrbpq_2)     0.00       0.00 r
+  u_controller/col_cnt_q_reg[1]/Q (sg13g2_dfrbpq_2)       0.36       0.36 f
+  u_compute_tree/col_sel[1] (compute_tree_ROW_PE4_COL_PE4_IN_W8_NUM_MUL4_ACC_W32_SHIFT_W5)     0.00     0.36 f
+  u_compute_tree/U469/Y (sg13g2_nand2_2)                  0.13       0.49 r
+  u_compute_tree/U468/Y (sg13g2_inv_4)                    0.11       0.60 f
+  u_compute_tree/U4848/Y (sg13g2_inv_4)                   0.10       0.70 r
+  u_compute_tree/U1749/X (sg13g2_buf_8)                   0.20       0.89 r
+  u_compute_tree/U1152/Y (sg13g2_inv_8)                   0.10       0.99 f
+  u_compute_tree/U592/Y (sg13g2_inv_2)                    0.22       1.21 r
+  u_compute_tree/U328/Y (sg13g2_inv_2)                    0.29       1.50 f
+  u_compute_tree/U9756/Y (sg13g2_a22oi_1)                 0.22       1.72 r
+  u_compute_tree/U9758/Y (sg13g2_nand2_1)                 0.25       1.96 f
+  u_compute_tree/U9762/X (sg13g2_xor2_1)                  0.31       2.27 r
+  u_compute_tree/U1227/Y (sg13g2_nor2b_2)                 0.31       2.58 r
+  u_compute_tree/U5508/Y (sg13g2_nand2_1)                 0.17       2.75 f
+  u_compute_tree/U5507/Y (sg13g2_nor2_2)                  0.15       2.90 r
+  u_compute_tree/U616/Y (sg13g2_nand2_2)                  0.11       3.01 f
+  u_compute_tree/U1839/Y (sg13g2_nand2_2)                 0.11       3.12 r
+  u_compute_tree/U1838/Y (sg13g2_a21oi_2)                 0.17       3.29 f
+  u_compute_tree/U2085/Y (sg13g2_o21ai_1)                 0.26       3.55 r
+  u_compute_tree/U2084/Y (sg13g2_nand2_2)                 0.23       3.78 f
+  u_compute_tree/U2218/Y (sg13g2_nor2b_2)                 0.14       3.93 r
+  u_compute_tree/U2217/Y (sg13g2_inv_2)                   0.09       4.02 f
+  u_compute_tree/U1824/Y (sg13g2_nand3_1)                 0.10       4.12 r
+  u_compute_tree/U1823/Y (sg13g2_nand2_2)                 0.21       4.33 f
+  u_compute_tree/U1825/Y (sg13g2_a21oi_2)                 0.21       4.55 r
+  u_compute_tree/U2213/Y (sg13g2_inv_2)                   0.09       4.64 f
+  u_compute_tree/U2209/Y (sg13g2_a21oi_2)                 0.15       4.79 r
+  u_compute_tree/U2208/Y (sg13g2_nand2_1)                 0.17       4.96 f
+  u_compute_tree/U2206/Y (sg13g2_nand2_2)                 0.12       5.08 r
+  u_compute_tree/U839/Y (sg13g2_inv_1)                    0.10       5.18 f
+  u_compute_tree/U1844/Y (sg13g2_a21oi_2)                 0.21       5.38 r
+  u_compute_tree/U1842/Y (sg13g2_a21oi_2)                 0.20       5.59 f
+  u_compute_tree/U543/Y (sg13g2_nand2_2)                  0.09       5.68 r
+  u_compute_tree/U1291/Y (sg13g2_nand2_1)                 0.14       5.82 f
+  u_compute_tree/U2082/Y (sg13g2_nor3_2)                  0.21       6.03 r
+  u_compute_tree/U2081/Y (sg13g2_a21oi_2)                 0.18       6.21 f
+  u_compute_tree/U1274/X (sg13g2_buf_4)                   0.20       6.41 f
+  u_compute_tree/U26818/Y (sg13g2_a21oi_1)                0.16       6.57 r
+  u_compute_tree/U26819/Y (sg13g2_o21ai_1)                0.13       6.70 f
+  u_compute_tree/row_requant_array_i/gen_row_unit[2].i_row_requant_unit/pack_q_reg[27]/D (sg13g2_dfrbpq_1)     0.00     6.70 f
+  data arrival time                                                  6.70
+
+  clock MY_CLK (rise edge)                                7.00       7.00
+  clock network delay (ideal)                             0.00       7.00
+  clock uncertainty                                      -0.07       6.93
+  u_compute_tree/row_requant_array_i/gen_row_unit[2].i_row_requant_unit/pack_q_reg[27]/CLK (sg13g2_dfrbpq_1)     0.00     6.93 r
+  library setup time                                     -0.23       6.70
+  data required time                                                 6.70
+  --------------------------------------------------------------------------
+  data required time                                                 6.70
+  data arrival time                                                 -6.70
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+  Startpoint: u_compute_tree/g_col[3].g_delayed.w_q_reg[2][17]
+              (rising edge-triggered flip-flop clocked by MY_CLK)
+  Endpoint: u_compute_tree/g_col[3].g_row[0].PE_i/S_reg[10]
+            (rising edge-triggered flip-flop clocked by MY_CLK)
+  Path Group: MY_CLK
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  basil_linear_accel 10k                   sg13g2_stdcell_slow_1p08V_125C
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock MY_CLK (rise edge)                                0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  u_compute_tree/g_col[3].g_delayed.w_q_reg[2][17]/CLK (sg13g2_dfrbpq_1)     0.00 #     0.00 r
+  u_compute_tree/g_col[3].g_delayed.w_q_reg[2][17]/Q (sg13g2_dfrbpq_1)     0.42     0.42 r
+  u_compute_tree/U2721/Y (sg13g2_inv_2)                   0.30       0.72 f
+  u_compute_tree/U4902/X (sg13g2_buf_2)                   0.32       1.04 f
+  u_compute_tree/U10960/Y (sg13g2_nor2_1)                 0.27       1.31 r
+  u_compute_tree/U4945/Y (sg13g2_inv_1)                   0.34       1.64 f
+  u_compute_tree/U4946/Y (sg13g2_inv_1)                   0.35       1.99 r
+  u_compute_tree/U23469/Y (sg13g2_a22oi_1)                0.24       2.23 f
+  u_compute_tree/U23470/Y (sg13g2_o21ai_1)                0.21       2.44 r
+  u_compute_tree/U23474/Y (sg13g2_xnor2_1)                0.42       2.86 r
+  u_compute_tree/U23609/Y (sg13g2_xnor2_1)                0.35       3.21 r
+  u_compute_tree/U23611/X (sg13g2_a21o_1)                 0.28       3.49 r
+  u_compute_tree/U23612/Y (sg13g2_o21ai_1)                0.21       3.70 f
+  u_compute_tree/U23614/X (sg13g2_xor2_1)                 0.32       4.02 r
+  u_compute_tree/U932/Y (sg13g2_nand2_1)                  0.26       4.28 f
+  u_compute_tree/U964/Y (sg13g2_nand2_1)                  0.21       4.49 r
+  u_compute_tree/U23682/Y (sg13g2_xnor2_1)                0.31       4.80 r
+  u_compute_tree/U23686/Y (sg13g2_nand2_2)                0.19       4.99 f
+  u_compute_tree/U23687/Y (sg13g2_o21ai_1)                0.19       5.18 r
+  u_compute_tree/U23688/X (sg13g2_xor2_1)                 0.31       5.49 f
+  u_compute_tree/U994/Y (sg13g2_nor2_1)                   0.31       5.80 r
+  u_compute_tree/U23717/Y (sg13g2_nor2_2)                 0.17       5.97 f
+  u_compute_tree/U23718/Y (sg13g2_xnor2_1)                0.27       6.25 f
+  u_compute_tree/U23719/Y (sg13g2_xnor2_1)                0.24       6.48 f
+  u_compute_tree/U23721/Y (sg13g2_o21ai_1)                0.19       6.67 r
+  u_compute_tree/g_col[3].g_row[0].PE_i/S_reg[10]/D (sg13g2_dfrbpq_1)     0.00     6.67 r
+  data arrival time                                                  6.67
+
+  clock MY_CLK (rise edge)                                7.00       7.00
+  clock network delay (ideal)                             0.00       7.00
+  clock uncertainty                                      -0.07       6.93
+  u_compute_tree/g_col[3].g_row[0].PE_i/S_reg[10]/CLK (sg13g2_dfrbpq_1)     0.00     6.93 r
+  library setup time                                     -0.26       6.67
+  data required time                                                 6.67
+  --------------------------------------------------------------------------
+  data required time                                                 6.67
+  data arrival time                                                 -6.67
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+  Startpoint: u_compute_tree/g_col[2].g_delayed.w_q_reg[1][1]
+              (rising edge-triggered flip-flop clocked by MY_CLK)
+  Endpoint: u_compute_tree/g_col[2].g_row[0].PE_i/S_reg[11]
+            (rising edge-triggered flip-flop clocked by MY_CLK)
+  Path Group: MY_CLK
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  basil_linear_accel 10k                   sg13g2_stdcell_slow_1p08V_125C
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock MY_CLK (rise edge)                                0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  u_compute_tree/g_col[2].g_delayed.w_q_reg[1][1]/CLK (sg13g2_dfrbpq_2)     0.00 #     0.00 r
+  u_compute_tree/g_col[2].g_delayed.w_q_reg[1][1]/Q (sg13g2_dfrbpq_2)     0.36     0.36 f
+  u_compute_tree/U4976/Y (sg13g2_inv_4)                   0.16       0.52 r
+  u_compute_tree/U4975/Y (sg13g2_inv_4)                   0.11       0.62 f
+  u_compute_tree/U2000/Y (sg13g2_nand2_2)                 0.08       0.71 r
+  u_compute_tree/U606/X (sg13g2_and2_1)                   0.23       0.93 r
+  u_compute_tree/U608/Y (sg13g2_inv_2)                    0.21       1.15 f
+  u_compute_tree/U593/Y (sg13g2_inv_1)                    0.46       1.60 r
+  u_compute_tree/U8499/Y (sg13g2_xnor2_1)                 0.42       2.03 r
+  u_compute_tree/U8500/X (sg13g2_xor2_1)                  0.39       2.41 r
+  u_compute_tree/U8501/X (sg13g2_xor2_1)                  0.39       2.80 r
+  u_compute_tree/U3984/Y (sg13g2_a21oi_1)                 0.32       3.12 f
+  u_compute_tree/U8599/Y (sg13g2_xnor2_1)                 0.34       3.46 r
+  u_compute_tree/U8701/Y (sg13g2_nor2b_1)                 0.15       3.61 f
+  u_compute_tree/U8702/Y (sg13g2_nor2_1)                  0.26       3.88 r
+  u_compute_tree/U8708/X (sg13g2_xor2_1)                  0.39       4.26 r
+  u_compute_tree/U629/X (sg13g2_xor2_1)                   0.38       4.65 r
+  u_compute_tree/U8712/X (sg13g2_xor2_1)                  0.36       5.01 r
+  u_compute_tree/U60/Y (sg13g2_nand2_1)                   0.29       5.29 f
+  u_compute_tree/U449/Y (sg13g2_nand2_2)                  0.14       5.44 r
+  u_compute_tree/U448/Y (sg13g2_xnor2_1)                  0.23       5.67 f
+  u_compute_tree/U3068/Y (sg13g2_nor2_2)                  0.28       5.95 r
+  u_compute_tree/U465/Y (sg13g2_nor2_2)                   0.12       6.07 f
+  u_compute_tree/U20299/Y (sg13g2_xnor2_1)                0.21       6.28 f
+  u_compute_tree/U20300/X (sg13g2_xor2_1)                 0.20       6.48 f
+  u_compute_tree/U20302/Y (sg13g2_o21ai_1)                0.19       6.67 r
+  u_compute_tree/g_col[2].g_row[0].PE_i/S_reg[11]/D (sg13g2_dfrbpq_1)     0.00     6.67 r
+  data arrival time                                                  6.67
+
+  clock MY_CLK (rise edge)                                7.00       7.00
+  clock network delay (ideal)                             0.00       7.00
+  clock uncertainty                                      -0.07       6.93
+  u_compute_tree/g_col[2].g_row[0].PE_i/S_reg[11]/CLK (sg13g2_dfrbpq_1)     0.00     6.93 r
+  library setup time                                     -0.26       6.67
+  data required time                                                 6.67
+  --------------------------------------------------------------------------
+  data required time                                                 6.67
+  data arrival time                                                 -6.67
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+  Startpoint: u_compute_tree/g_col[1].g_delayed.w_q_reg[0][19]
+              (rising edge-triggered flip-flop clocked by MY_CLK)
+  Endpoint: u_compute_tree/g_col[1].g_row[0].PE_i/S_reg[8]
+            (rising edge-triggered flip-flop clocked by MY_CLK)
+  Path Group: MY_CLK
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  basil_linear_accel 10k                   sg13g2_stdcell_slow_1p08V_125C
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock MY_CLK (rise edge)                                0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  u_compute_tree/g_col[1].g_delayed.w_q_reg[0][19]/CLK (sg13g2_dfrbpq_2)     0.00 #     0.00 r
+  u_compute_tree/g_col[1].g_delayed.w_q_reg[0][19]/Q (sg13g2_dfrbpq_2)     0.40     0.40 f
+  u_compute_tree/U297/Y (sg13g2_nor2_1)                   0.30       0.70 r
+  u_compute_tree/U4925/X (sg13g2_and2_1)                  0.25       0.96 r
+  u_compute_tree/U4926/Y (sg13g2_inv_2)                   0.13       1.08 f
+  u_compute_tree/U5680/Y (sg13g2_o21ai_1)                 0.10       1.19 r
+  u_compute_tree/U15696/X (sg13g2_buf_2)                  0.25       1.44 r
+  u_compute_tree/U5255/Y (sg13g2_inv_2)                   0.13       1.57 f
+  u_compute_tree/U1654/Y (sg13g2_inv_2)                   0.22       1.79 r
+  u_compute_tree/U5273/Y (sg13g2_a21oi_1)                 0.31       2.10 f
+  u_compute_tree/U15922/Y (sg13g2_xnor2_1)                0.33       2.43 r
+  u_compute_tree/U15923/Y (sg13g2_nand3_1)                0.35       2.78 f
+  u_compute_tree/U15924/Y (sg13g2_o21ai_1)                0.33       3.11 r
+  u_compute_tree/U15925/Y (sg13g2_xnor2_1)                0.32       3.43 r
+  u_compute_tree/U15939/Y (sg13g2_xnor2_1)                0.34       3.77 r
+  u_compute_tree/U15940/X (sg13g2_xor2_1)                 0.35       4.12 r
+  u_compute_tree/U15941/Y (sg13g2_nand2_1)                0.26       4.37 f
+  u_compute_tree/U4281/Y (sg13g2_nand2_1)                 0.20       4.58 r
+  u_compute_tree/U15943/X (sg13g2_xor2_1)                 0.32       4.90 r
+  u_compute_tree/U15959/Y (sg13g2_nand2_1)                0.28       5.18 f
+  u_compute_tree/U16068/Y (sg13g2_nand2_2)                0.16       5.34 r
+  u_compute_tree/U16069/Y (sg13g2_xnor2_1)                0.28       5.62 r
+  u_compute_tree/U1122/Y (sg13g2_nor2_2)                  0.17       5.79 f
+  u_compute_tree/U487/Y (sg13g2_nor2_2)                   0.19       5.98 r
+  u_compute_tree/U486/Y (sg13g2_xnor2_1)                  0.22       6.19 r
+  u_compute_tree/U2812/Y (sg13g2_inv_2)                   0.12       6.31 f
+  u_compute_tree/U2811/Y (sg13g2_xnor2_1)                 0.19       6.50 r
+  u_compute_tree/U623/Y (sg13g2_nand2_2)                  0.13       6.63 f
+  u_compute_tree/U500/Y (sg13g2_nand2_2)                  0.07       6.70 r
+  u_compute_tree/g_col[1].g_row[0].PE_i/S_reg[8]/D (sg13g2_dfrbpq_1)     0.00     6.70 r
+  data arrival time                                                  6.70
+
+  clock MY_CLK (rise edge)                                7.00       7.00
+  clock network delay (ideal)                             0.00       7.00
+  clock uncertainty                                      -0.07       6.93
+  u_compute_tree/g_col[1].g_row[0].PE_i/S_reg[8]/CLK (sg13g2_dfrbpq_1)     0.00     6.93 r
+  library setup time                                     -0.23       6.70
+  data required time                                                 6.70
+  --------------------------------------------------------------------------
+  data required time                                                 6.70
+  data arrival time                                                 -6.70
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+1

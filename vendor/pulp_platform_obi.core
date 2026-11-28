@@ -1,0 +1,21 @@
+CAPI=2:
+# FuseSoC wrapper for the vendored pulp-platform OBI IP.
+# Upstream uses Bender; this lists the sources in dependency order for FuseSoC.
+
+name: pulp-platform.org::obi:0.1.7
+
+filesets:
+  rtl:
+    files:
+      - pulp_platform/obi/include/obi/assign.svh  : {is_include_file: true, include_path: pulp_platform/obi/include}
+      - pulp_platform/obi/include/obi/typedef.svh : {is_include_file: true, include_path: pulp_platform/obi/include}
+      - pulp_platform/obi/src/obi_pkg.sv
+      - pulp_platform/obi/src/obi_intf.sv
+      - pulp_platform/obi/src/obi_mux.sv
+    file_type: systemVerilogSource
+    depend:
+      - pulp-platform.org::common_cells
+
+targets:
+  default:
+    filesets: [rtl]

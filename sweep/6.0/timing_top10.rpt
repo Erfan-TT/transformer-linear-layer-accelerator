@@ -1,0 +1,377 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 10
+Design : basil_linear_accel
+Version: S-2021.06-SP4
+Date   : Sun Nov  8 05:45:21 2026
+****************************************
+
+ # A fanout number of 1000 was used for high fanout net computations.
+
+Operating Conditions: sg13g2_stdcell_slow_1p08V_125C   Library: sg13g2_stdcell_slow_1p08V_125C
+Wire Load Model Mode: top
+
+  Startpoint: u_sram/GEN_SRAM[2].u_bank/GEN_DEPTH[0].GEN_WIDTH[2].u_sram
+              (rising edge-triggered flip-flop clocked by MY_CLK)
+  Endpoint: obi_rsp_o[rdata][31]
+            (output port clocked by MY_CLK)
+  Path Group: MY_CLK
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  basil_linear_accel 10k                   sg13g2_stdcell_slow_1p08V_125C
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock MY_CLK (rise edge)                                0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  u_sram/GEN_SRAM[2].u_bank/GEN_DEPTH[0].GEN_WIDTH[2].u_sram/A_CLK (RM_IHPSG13_2P_256x32_c2_bm_bist)     0.00     0.00 r
+  u_sram/GEN_SRAM[2].u_bank/GEN_DEPTH[0].GEN_WIDTH[2].u_sram/A_DOUT[31] (RM_IHPSG13_2P_256x32_c2_bm_bist)     5.16     5.16 f
+  U1268/Y (sg13g2_nand2_2)                                0.06       5.23 r
+  U1267/Y (sg13g2_nand2_2)                                0.13       5.36 f
+  U1266/Y (sg13g2_nor2_2)                                 0.12       5.47 r
+  U1265/Y (sg13g2_nand3_1)                                0.19       5.66 f
+  obi_rsp_o[rdata][31] (out)                              0.00       5.66 f
+  data arrival time                                                  5.66
+
+  clock MY_CLK (rise edge)                                6.00       6.00
+  clock network delay (ideal)                             0.00       6.00
+  clock uncertainty                                      -0.07       5.93
+  output external delay                                  -0.50       5.43
+  data required time                                                 5.43
+  --------------------------------------------------------------------------
+  data required time                                                 5.43
+  data arrival time                                                 -5.66
+  --------------------------------------------------------------------------
+  slack (VIOLATED)                                                  -0.23
+
+
+  Startpoint: u_sram/GEN_SRAM[2].u_bank/GEN_DEPTH[0].GEN_WIDTH[2].u_sram
+              (rising edge-triggered flip-flop clocked by MY_CLK)
+  Endpoint: obi_rsp_o[rdata][28]
+            (output port clocked by MY_CLK)
+  Path Group: MY_CLK
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  basil_linear_accel 10k                   sg13g2_stdcell_slow_1p08V_125C
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock MY_CLK (rise edge)                                0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  u_sram/GEN_SRAM[2].u_bank/GEN_DEPTH[0].GEN_WIDTH[2].u_sram/A_CLK (RM_IHPSG13_2P_256x32_c2_bm_bist)     0.00     0.00 r
+  u_sram/GEN_SRAM[2].u_bank/GEN_DEPTH[0].GEN_WIDTH[2].u_sram/A_DOUT[28] (RM_IHPSG13_2P_256x32_c2_bm_bist)     5.16     5.16 f
+  U1312/Y (sg13g2_nand2_2)                                0.06       5.23 r
+  U1311/Y (sg13g2_nand2_2)                                0.13       5.36 f
+  U1310/Y (sg13g2_nor2_2)                                 0.12       5.47 r
+  U1309/Y (sg13g2_nand3_1)                                0.19       5.66 f
+  obi_rsp_o[rdata][28] (out)                              0.00       5.66 f
+  data arrival time                                                  5.66
+
+  clock MY_CLK (rise edge)                                6.00       6.00
+  clock network delay (ideal)                             0.00       6.00
+  clock uncertainty                                      -0.07       5.93
+  output external delay                                  -0.50       5.43
+  data required time                                                 5.43
+  --------------------------------------------------------------------------
+  data required time                                                 5.43
+  data arrival time                                                 -5.66
+  --------------------------------------------------------------------------
+  slack (VIOLATED)                                                  -0.23
+
+
+  Startpoint: u_sram/GEN_SRAM[2].u_bank/GEN_DEPTH[0].GEN_WIDTH[2].u_sram
+              (rising edge-triggered flip-flop clocked by MY_CLK)
+  Endpoint: obi_rsp_o[rdata][23]
+            (output port clocked by MY_CLK)
+  Path Group: MY_CLK
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  basil_linear_accel 10k                   sg13g2_stdcell_slow_1p08V_125C
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock MY_CLK (rise edge)                                0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  u_sram/GEN_SRAM[2].u_bank/GEN_DEPTH[0].GEN_WIDTH[2].u_sram/A_CLK (RM_IHPSG13_2P_256x32_c2_bm_bist)     0.00     0.00 r
+  u_sram/GEN_SRAM[2].u_bank/GEN_DEPTH[0].GEN_WIDTH[2].u_sram/A_DOUT[23] (RM_IHPSG13_2P_256x32_c2_bm_bist)     5.16     5.16 f
+  U1359/Y (sg13g2_nand2_2)                                0.06       5.23 r
+  U1358/Y (sg13g2_nand2_2)                                0.13       5.36 f
+  U1354/Y (sg13g2_nor2_2)                                 0.12       5.47 r
+  U1353/Y (sg13g2_nand3_1)                                0.19       5.66 f
+  obi_rsp_o[rdata][23] (out)                              0.00       5.66 f
+  data arrival time                                                  5.66
+
+  clock MY_CLK (rise edge)                                6.00       6.00
+  clock network delay (ideal)                             0.00       6.00
+  clock uncertainty                                      -0.07       5.93
+  output external delay                                  -0.50       5.43
+  data required time                                                 5.43
+  --------------------------------------------------------------------------
+  data required time                                                 5.43
+  data arrival time                                                 -5.66
+  --------------------------------------------------------------------------
+  slack (VIOLATED)                                                  -0.23
+
+
+  Startpoint: u_sram/GEN_SRAM[2].u_bank/GEN_DEPTH[0].GEN_WIDTH[2].u_sram
+              (rising edge-triggered flip-flop clocked by MY_CLK)
+  Endpoint: obi_rsp_o[rdata][19]
+            (output port clocked by MY_CLK)
+  Path Group: MY_CLK
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  basil_linear_accel 10k                   sg13g2_stdcell_slow_1p08V_125C
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock MY_CLK (rise edge)                                0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  u_sram/GEN_SRAM[2].u_bank/GEN_DEPTH[0].GEN_WIDTH[2].u_sram/A_CLK (RM_IHPSG13_2P_256x32_c2_bm_bist)     0.00     0.00 r
+  u_sram/GEN_SRAM[2].u_bank/GEN_DEPTH[0].GEN_WIDTH[2].u_sram/A_DOUT[19] (RM_IHPSG13_2P_256x32_c2_bm_bist)     5.16     5.16 f
+  U1337/Y (sg13g2_nand2_2)                                0.06       5.23 r
+  U1336/Y (sg13g2_nand2_2)                                0.13       5.36 f
+  U1332/Y (sg13g2_nor2_2)                                 0.12       5.47 r
+  U1331/Y (sg13g2_nand3_1)                                0.19       5.66 f
+  obi_rsp_o[rdata][19] (out)                              0.00       5.66 f
+  data arrival time                                                  5.66
+
+  clock MY_CLK (rise edge)                                6.00       6.00
+  clock network delay (ideal)                             0.00       6.00
+  clock uncertainty                                      -0.07       5.93
+  output external delay                                  -0.50       5.43
+  data required time                                                 5.43
+  --------------------------------------------------------------------------
+  data required time                                                 5.43
+  data arrival time                                                 -5.66
+  --------------------------------------------------------------------------
+  slack (VIOLATED)                                                  -0.23
+
+
+  Startpoint: u_sram/GEN_SRAM[2].u_bank/GEN_DEPTH[0].GEN_WIDTH[2].u_sram
+              (rising edge-triggered flip-flop clocked by MY_CLK)
+  Endpoint: obi_rsp_o[rdata][17]
+            (output port clocked by MY_CLK)
+  Path Group: MY_CLK
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  basil_linear_accel 10k                   sg13g2_stdcell_slow_1p08V_125C
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock MY_CLK (rise edge)                                0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  u_sram/GEN_SRAM[2].u_bank/GEN_DEPTH[0].GEN_WIDTH[2].u_sram/A_CLK (RM_IHPSG13_2P_256x32_c2_bm_bist)     0.00     0.00 r
+  u_sram/GEN_SRAM[2].u_bank/GEN_DEPTH[0].GEN_WIDTH[2].u_sram/A_DOUT[17] (RM_IHPSG13_2P_256x32_c2_bm_bist)     5.16     5.16 f
+  U1381/Y (sg13g2_nand2_2)                                0.06       5.23 r
+  U1380/Y (sg13g2_nand2_2)                                0.13       5.36 f
+  U1376/Y (sg13g2_nor2_2)                                 0.12       5.47 r
+  U1375/Y (sg13g2_nand3_1)                                0.19       5.66 f
+  obi_rsp_o[rdata][17] (out)                              0.00       5.66 f
+  data arrival time                                                  5.66
+
+  clock MY_CLK (rise edge)                                6.00       6.00
+  clock network delay (ideal)                             0.00       6.00
+  clock uncertainty                                      -0.07       5.93
+  output external delay                                  -0.50       5.43
+  data required time                                                 5.43
+  --------------------------------------------------------------------------
+  data required time                                                 5.43
+  data arrival time                                                 -5.66
+  --------------------------------------------------------------------------
+  slack (VIOLATED)                                                  -0.23
+
+
+  Startpoint: u_sram/GEN_SRAM[2].u_bank/GEN_DEPTH[0].GEN_WIDTH[2].u_sram
+              (rising edge-triggered flip-flop clocked by MY_CLK)
+  Endpoint: obi_rsp_o[rdata][11]
+            (output port clocked by MY_CLK)
+  Path Group: MY_CLK
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  basil_linear_accel 10k                   sg13g2_stdcell_slow_1p08V_125C
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock MY_CLK (rise edge)                                0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  u_sram/GEN_SRAM[2].u_bank/GEN_DEPTH[0].GEN_WIDTH[2].u_sram/A_CLK (RM_IHPSG13_2P_256x32_c2_bm_bist)     0.00     0.00 r
+  u_sram/GEN_SRAM[2].u_bank/GEN_DEPTH[0].GEN_WIDTH[2].u_sram/A_DOUT[11] (RM_IHPSG13_2P_256x32_c2_bm_bist)     5.16     5.16 f
+  U1290/Y (sg13g2_nand2_2)                                0.06       5.23 r
+  U1289/Y (sg13g2_nand2_2)                                0.13       5.36 f
+  U1288/Y (sg13g2_nor2_2)                                 0.12       5.47 r
+  U1287/Y (sg13g2_nand3_1)                                0.19       5.66 f
+  obi_rsp_o[rdata][11] (out)                              0.00       5.66 f
+  data arrival time                                                  5.66
+
+  clock MY_CLK (rise edge)                                6.00       6.00
+  clock network delay (ideal)                             0.00       6.00
+  clock uncertainty                                      -0.07       5.93
+  output external delay                                  -0.50       5.43
+  data required time                                                 5.43
+  --------------------------------------------------------------------------
+  data required time                                                 5.43
+  data arrival time                                                 -5.66
+  --------------------------------------------------------------------------
+  slack (VIOLATED)                                                  -0.23
+
+
+  Startpoint: u_sram/GEN_SRAM[2].u_bank/GEN_DEPTH[0].GEN_WIDTH[2].u_sram
+              (rising edge-triggered flip-flop clocked by MY_CLK)
+  Endpoint: obi_rsp_o[rdata][10]
+            (output port clocked by MY_CLK)
+  Path Group: MY_CLK
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  basil_linear_accel 10k                   sg13g2_stdcell_slow_1p08V_125C
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock MY_CLK (rise edge)                                0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  u_sram/GEN_SRAM[2].u_bank/GEN_DEPTH[0].GEN_WIDTH[2].u_sram/A_CLK (RM_IHPSG13_2P_256x32_c2_bm_bist)     0.00     0.00 r
+  u_sram/GEN_SRAM[2].u_bank/GEN_DEPTH[0].GEN_WIDTH[2].u_sram/A_DOUT[10] (RM_IHPSG13_2P_256x32_c2_bm_bist)     5.16     5.16 f
+  U1400/Y (sg13g2_nand2_2)                                0.06       5.23 r
+  U1399/Y (sg13g2_nand2_2)                                0.13       5.36 f
+  U1398/Y (sg13g2_nor2_2)                                 0.12       5.47 r
+  U1397/Y (sg13g2_nand3_1)                                0.19       5.66 f
+  obi_rsp_o[rdata][10] (out)                              0.00       5.66 f
+  data arrival time                                                  5.66
+
+  clock MY_CLK (rise edge)                                6.00       6.00
+  clock network delay (ideal)                             0.00       6.00
+  clock uncertainty                                      -0.07       5.93
+  output external delay                                  -0.50       5.43
+  data required time                                                 5.43
+  --------------------------------------------------------------------------
+  data required time                                                 5.43
+  data arrival time                                                 -5.66
+  --------------------------------------------------------------------------
+  slack (VIOLATED)                                                  -0.23
+
+
+  Startpoint: u_sram/GEN_SRAM[2].u_bank/GEN_DEPTH[0].GEN_WIDTH[2].u_sram
+              (rising edge-triggered flip-flop clocked by MY_CLK)
+  Endpoint: obi_rsp_o[rdata][12]
+            (output port clocked by MY_CLK)
+  Path Group: MY_CLK
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  basil_linear_accel 10k                   sg13g2_stdcell_slow_1p08V_125C
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock MY_CLK (rise edge)                                0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  u_sram/GEN_SRAM[2].u_bank/GEN_DEPTH[0].GEN_WIDTH[2].u_sram/A_CLK (RM_IHPSG13_2P_256x32_c2_bm_bist)     0.00     0.00 r
+  u_sram/GEN_SRAM[2].u_bank/GEN_DEPTH[0].GEN_WIDTH[2].u_sram/A_DOUT[12] (RM_IHPSG13_2P_256x32_c2_bm_bist)     5.16     5.16 f
+  U1801/Y (sg13g2_nand2_2)                                0.06       5.23 r
+  U1800/Y (sg13g2_nand2_2)                                0.13       5.36 f
+  U1796/Y (sg13g2_nor2_2)                                 0.12       5.47 r
+  U1195/Y (sg13g2_nand3_1)                                0.19       5.66 f
+  obi_rsp_o[rdata][12] (out)                              0.00       5.66 f
+  data arrival time                                                  5.66
+
+  clock MY_CLK (rise edge)                                6.00       6.00
+  clock network delay (ideal)                             0.00       6.00
+  clock uncertainty                                      -0.07       5.93
+  output external delay                                  -0.50       5.43
+  data required time                                                 5.43
+  --------------------------------------------------------------------------
+  data required time                                                 5.43
+  data arrival time                                                 -5.66
+  --------------------------------------------------------------------------
+  slack (VIOLATED)                                                  -0.23
+
+
+  Startpoint: u_sram/GEN_SRAM[2].u_bank/GEN_DEPTH[0].GEN_WIDTH[2].u_sram
+              (rising edge-triggered flip-flop clocked by MY_CLK)
+  Endpoint: obi_rsp_o[rdata][9]
+            (output port clocked by MY_CLK)
+  Path Group: MY_CLK
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  basil_linear_accel 10k                   sg13g2_stdcell_slow_1p08V_125C
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock MY_CLK (rise edge)                                0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  u_sram/GEN_SRAM[2].u_bank/GEN_DEPTH[0].GEN_WIDTH[2].u_sram/A_CLK (RM_IHPSG13_2P_256x32_c2_bm_bist)     0.00     0.00 r
+  u_sram/GEN_SRAM[2].u_bank/GEN_DEPTH[0].GEN_WIDTH[2].u_sram/A_DOUT[9] (RM_IHPSG13_2P_256x32_c2_bm_bist)     5.16     5.16 f
+  U1681/Y (sg13g2_nand2_2)                                0.06       5.23 r
+  U1680/Y (sg13g2_nand2_2)                                0.13       5.36 f
+  U1676/Y (sg13g2_nor2_2)                                 0.12       5.47 r
+  U1190/Y (sg13g2_nand3_1)                                0.19       5.66 f
+  obi_rsp_o[rdata][9] (out)                               0.00       5.66 f
+  data arrival time                                                  5.66
+
+  clock MY_CLK (rise edge)                                6.00       6.00
+  clock network delay (ideal)                             0.00       6.00
+  clock uncertainty                                      -0.07       5.93
+  output external delay                                  -0.50       5.43
+  data required time                                                 5.43
+  --------------------------------------------------------------------------
+  data required time                                                 5.43
+  data arrival time                                                 -5.66
+  --------------------------------------------------------------------------
+  slack (VIOLATED)                                                  -0.23
+
+
+  Startpoint: u_sram/GEN_SRAM[2].u_bank/GEN_DEPTH[0].GEN_WIDTH[2].u_sram
+              (rising edge-triggered flip-flop clocked by MY_CLK)
+  Endpoint: obi_rsp_o[rdata][8]
+            (output port clocked by MY_CLK)
+  Path Group: MY_CLK
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  basil_linear_accel 10k                   sg13g2_stdcell_slow_1p08V_125C
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock MY_CLK (rise edge)                                0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  u_sram/GEN_SRAM[2].u_bank/GEN_DEPTH[0].GEN_WIDTH[2].u_sram/A_CLK (RM_IHPSG13_2P_256x32_c2_bm_bist)     0.00     0.00 r
+  u_sram/GEN_SRAM[2].u_bank/GEN_DEPTH[0].GEN_WIDTH[2].u_sram/A_DOUT[8] (RM_IHPSG13_2P_256x32_c2_bm_bist)     5.16     5.16 f
+  U1504/Y (sg13g2_nand2_2)                                0.06       5.23 r
+  U1503/Y (sg13g2_nand2_2)                                0.13       5.36 f
+  U1499/Y (sg13g2_nor2_2)                                 0.12       5.47 r
+  U1183/Y (sg13g2_nand3_1)                                0.19       5.66 f
+  obi_rsp_o[rdata][8] (out)                               0.00       5.66 f
+  data arrival time                                                  5.66
+
+  clock MY_CLK (rise edge)                                6.00       6.00
+  clock network delay (ideal)                             0.00       6.00
+  clock uncertainty                                      -0.07       5.93
+  output external delay                                  -0.50       5.43
+  data required time                                                 5.43
+  --------------------------------------------------------------------------
+  data required time                                                 5.43
+  data arrival time                                                 -5.66
+  --------------------------------------------------------------------------
+  slack (VIOLATED)                                                  -0.23
+
+
+1

@@ -1,0 +1,157 @@
+ 
+****************************************
+Report : resources
+Design : basil_linear_accel
+Version: S-2021.06-SP4
+Date   : Sun Nov  8 05:45:25 2026
+****************************************
+
+
+Resource Report for this hierarchy in file
+        ../src/isa_accel_basil_linear_accel_0.1.0/rtl/basil_linear_accel_reg_top.sv
+=============================================================================
+| Cell           | Module         | Parameters | Contained Operations       |
+=============================================================================
+| gte_x_4        | DW_cmp         | width=18   | u_obi2mem/gte_47_I2 (linear_obi_to_mem.sv:47) |
+| lt_x_5         | DW_cmp         | width=18   | u_obi2mem/lt_47_I2 (linear_obi_to_mem.sv:47) |
+| lt_x_6         | DW_cmp         | width=18   | u_obi2mem/lt_47_I3 (linear_obi_to_mem.sv:47) |
+| eq_x_18        | DW_cmp         | width=14   | u_sram/eq_94_G2 (sram_wrapper.sv:94) |
+| lt_x_31        | DW_cmp         | width=18   | u_sram/lt_66_G3 (sram_wrapper.sv:66) |
+| add_x_52       | DW01_add       | width=17   | u_w_reader/add_63_2 (weight_and_bias_reader.sv:63) |
+| sub_x_58       | DW01_dec       | width=6    | u_controller/sub_149 (controller.sv:149) |
+| eq_x_59        | DW_cmp         | width=6    | u_controller/eq_175 (controller.sv:175) |
+| add_x_60       | DW01_inc       | width=6    | u_controller/add_178 (controller.sv:178) |
+| add_x_61       | DW01_inc       | width=2    | u_controller/add_196 (controller.sv:196) |
+| add_x_132      | DW01_add       | width=2    | u_controller/C690 (controller.sv:206) |
+      |                |            | u_controller/add_209 (controller.sv:209) |
+| DP_OP_227J2_122_6818            |            |                            |
+|                | DP_OP_227J2_122_6818 |      |                            |
+| DP_OP_228J2_123_1307            |            |                            |
+|                | DP_OP_228J2_123_1307 |      |                            |
+=============================================================================
+
+Datapath Report for DP_OP_227J2_122_6818
+==============================================================================
+| Cell                 | Contained Operations                                |
+==============================================================================
+| DP_OP_227J2_122_6818 | u_act_reader/add_51 (activation_reader.sv:51)       |
+|                      | u_sram/eq_94 (sram_wrapper.sv:94)                   |
+==============================================================================
+
+==============================================================================
+|       |      | Data     |       |                                          |
+| Var   | Type | Class    | Width | Expression                               |
+==============================================================================
+| I1    | PI   | Unsigned | 16    |                                          |
+| I2    | PI   | Unsigned | 10    |                                          |
+| I3    | PI   | Unsigned | 14    |                                          |
+| T141  | IFO  | Unsigned | 13    | O1[16:4]                                 |
+| O1    | PO   | Unsigned | 17    | I1 + I2 (activation_reader.sv:51)        |
+| O2    | PO   | Unsigned | 1     | I3 == T141 (sram_wrapper.sv:94)          |
+==============================================================================
+
+Datapath Report for DP_OP_228J2_123_1307
+==============================================================================
+| Cell                 | Contained Operations                                |
+==============================================================================
+| DP_OP_228J2_123_1307 | u_writer/add_37 (output_writer.sv:37)               |
+|                      | u_sram/lt_69_G3 (sram_wrapper.sv:69)                |
+|                      | u_sram/eq_94_G3 (sram_wrapper.sv:94)                |
+==============================================================================
+
+==============================================================================
+|       |      | Data     |       |                                          |
+| Var   | Type | Class    | Width | Expression                               |
+==============================================================================
+| I1    | PI   | Unsigned | 16    |                                          |
+| I2    | PI   | Unsigned | 6     |                                          |
+| I3    | PI   | Unsigned | 14    |                                          |
+| T149  | IFO  | Unsigned | 13    | O1[16:4]                                 |
+| O1    | PO   | Unsigned | 17    | I1 + I2 (output_writer.sv:37)            |
+| O2    | PO   | Unsigned | 1     | O1 < $unsigned(14'b11000000000000) (sram_wrapper.sv:69) |
+| O3    | PO   | Unsigned | 1     | I3 == T149 (sram_wrapper.sv:94)          |
+==============================================================================
+
+
+Implementation Report
+===============================================================================
+|                    |                  | Current            | Set            |
+| Cell               | Module           | Implementation     | Implementation |
+===============================================================================
+| gte_x_4            | DW_cmp           | apparch (area)     |                |
+| lt_x_5             | DW_cmp           | apparch (area)     |                |
+| lt_x_6             | DW_cmp           | apparch (area)     |                |
+| eq_x_18            | DW_cmp           | apparch (area)     |                |
+| lt_x_31            | DW_cmp           | apparch (area)     |                |
+| add_x_52           | DW01_add         | apparch (area)     |                |
+| sub_x_58           | DW01_dec         | apparch (area)     |                |
+| eq_x_59            | DW_cmp           | apparch (area)     |                |
+| add_x_60           | DW01_inc         | apparch (area)     |                |
+| add_x_61           | DW01_inc         | apparch (area)     |                |
+| add_x_132          | DW01_add         | apparch (area)     |                |
+| DP_OP_227J2_122_6818                  |                    |                |
+|                    | DP_OP_227J2_122_6818 | str (area)     |                |
+| DP_OP_228J2_123_1307                  |                    |                |
+|                    | DP_OP_228J2_123_1307 | str (area)     |                |
+===============================================================================
+
+ 
+****************************************
+Design : compute_tree_ROW_PE4_COL_PE4_IN_W8_NUM_MUL4_ACC_W32_SHIFT_W5
+****************************************
+
+Resource Report for this hierarchy in file
+        ../src/isa_accel_basil_linear_accel_0.1.0/rtl/compute_tree/compute_tree.sv
+=============================================================================
+| Cell           | Module         | Parameters | Contained Operations       |
+=============================================================================
+| ashr_45        | DW_rightsh     | A_width=32 | row_requant_array_i/gen_row_unit[3].i_row_requant_unit/sra_50 (row_requant_unit.sv:50) |
+| SH_width=5 |  |
+| gt_x_46        | DW_cmp         | width=32   | row_requant_array_i/gen_row_unit[3].i_row_requant_unit/gt_54 (row_requant_unit.sv:54) |
+| lt_x_47        | DW_cmp         | width=32   | row_requant_array_i/gen_row_unit[3].i_row_requant_unit/lt_56 (row_requant_unit.sv:56) |
+| ashr_51        | DW_rightsh     | A_width=32 | row_requant_array_i/gen_row_unit[0].i_row_requant_unit/sra_50 (row_requant_unit.sv:50) |
+| SH_width=5 |  |
+| gt_x_52        | DW_cmp         | width=32   | row_requant_array_i/gen_row_unit[0].i_row_requant_unit/gt_54 (row_requant_unit.sv:54) |
+| lt_x_53        | DW_cmp         | width=32   | row_requant_array_i/gen_row_unit[0].i_row_requant_unit/lt_56 (row_requant_unit.sv:56) |
+| ashr_57        | DW_rightsh     | A_width=32 | row_requant_array_i/gen_row_unit[1].i_row_requant_unit/sra_50 (row_requant_unit.sv:50) |
+| SH_width=5 |  |
+| gt_x_58        | DW_cmp         | width=32   | row_requant_array_i/gen_row_unit[1].i_row_requant_unit/gt_54 (row_requant_unit.sv:54) |
+| lt_x_59        | DW_cmp         | width=32   | row_requant_array_i/gen_row_unit[1].i_row_requant_unit/lt_56 (row_requant_unit.sv:56) |
+| ashr_63        | DW_rightsh     | A_width=32 | row_requant_array_i/gen_row_unit[2].i_row_requant_unit/sra_50 (row_requant_unit.sv:50) |
+| SH_width=5 |  |
+| gt_x_64        | DW_cmp         | width=32   | row_requant_array_i/gen_row_unit[2].i_row_requant_unit/gt_54 (row_requant_unit.sv:54) |
+| lt_x_65        | DW_cmp         | width=32   | row_requant_array_i/gen_row_unit[2].i_row_requant_unit/lt_56 (row_requant_unit.sv:56) |
+=============================================================================
+
+
+Datapath Extraction Report
+
+Information: Operator associated with resources 'row_requant_array_i/gen_row_unit[3].i_row_requant_unit/gt_54 (row_requant_unit.sv:54)' in design 'compute_tree_ROW_PE4_COL_PE4_IN_W8_NUM_MUL4_ACC_W32_SHIFT_W5' breaks the datapath extraction because there is leakage due to truncation on the fanout of its driver 'row_requant_array_i/gen_row_unit[3].i_row_requant_unit/sra_50 (row_requant_unit.sv:50)'.  (HDL-120)
+
+Information: Operator associated with resources 'row_requant_array_i/gen_row_unit[0].i_row_requant_unit/gt_54 (row_requant_unit.sv:54)' in design 'compute_tree_ROW_PE4_COL_PE4_IN_W8_NUM_MUL4_ACC_W32_SHIFT_W5' breaks the datapath extraction because there is leakage due to truncation on the fanout of its driver 'row_requant_array_i/gen_row_unit[0].i_row_requant_unit/sra_50 (row_requant_unit.sv:50)'.  (HDL-120)
+
+Information: Operator associated with resources 'row_requant_array_i/gen_row_unit[1].i_row_requant_unit/gt_54 (row_requant_unit.sv:54)' in design 'compute_tree_ROW_PE4_COL_PE4_IN_W8_NUM_MUL4_ACC_W32_SHIFT_W5' breaks the datapath extraction because there is leakage due to truncation on the fanout of its driver 'row_requant_array_i/gen_row_unit[1].i_row_requant_unit/sra_50 (row_requant_unit.sv:50)'.  (HDL-120)
+
+Information: Operator associated with resources 'row_requant_array_i/gen_row_unit[2].i_row_requant_unit/gt_54 (row_requant_unit.sv:54)' in design 'compute_tree_ROW_PE4_COL_PE4_IN_W8_NUM_MUL4_ACC_W32_SHIFT_W5' breaks the datapath extraction because there is leakage due to truncation on the fanout of its driver 'row_requant_array_i/gen_row_unit[2].i_row_requant_unit/sra_50 (row_requant_unit.sv:50)'.  (HDL-120)
+
+
+Implementation Report
+===============================================================================
+|                    |                  | Current            | Set            |
+| Cell               | Module           | Implementation     | Implementation |
+===============================================================================
+| ashr_45            | DW_rightsh       | astr (area)        |                |
+| gt_x_46            | DW_cmp           | apparch (area)     |                |
+| lt_x_47            | DW_cmp           | apparch (area)     |                |
+| ashr_51            | DW_rightsh       | astr (area)        |                |
+| gt_x_52            | DW_cmp           | apparch (area)     |                |
+| lt_x_53            | DW_cmp           | apparch (area)     |                |
+| ashr_57            | DW_rightsh       | astr (area)        |                |
+| gt_x_58            | DW_cmp           | apparch (area)     |                |
+| lt_x_59            | DW_cmp           | apparch (area)     |                |
+| ashr_63            | DW_rightsh       | astr (area)        |                |
+| gt_x_64            | DW_cmp           | apparch (area)     |                |
+| lt_x_65            | DW_cmp           | apparch (area)     |                |
+===============================================================================
+
+1

@@ -1,0 +1,57 @@
+# Multi-mode multi-corner setup: one functional mode, three corners.
+#   setup_slow  slow_1p08V_125C   setup sign-off
+#   hold_fast   fast_1p32V_m40C   hold sign-off
+#   view_typ    typ_1p20V_25C     reference (power)
+# RC corners use the LEF-based extraction scale factors (no QRC deck).
+
+# Each set carries the SRAM Liberty for the SAME corner as the cells. A
+# typical memory inside a slow view is the single easiest way to produce a
+# timing report that looks fine and is not. (The SRAM's fast file is
+# characterised at -55 C, not -40 C; see globals.tcl.)
+create_library_set -name libset_slow -timing [concat [list $design(lib_slow)] $design(lib_sram_slow)]
+create_library_set -name libset_typ  -timing [concat [list $design(lib_typ)]  $design(lib_sram_typ)]
+create_library_set -name libset_fast -timing [concat [list $design(lib_fast)] $design(lib_sram_fast)]
+
+create_opcond -name opcond_slow -process 1.0 \
+  -voltage [lindex $design(opcond_slow) 0] -temperature [lindex $design(opcond_slow) 1]
+create_opcond -name opcond_typ  -process 1.0 \
+  -voltage [lindex $design(opcond_typ)  0] -temperature [lindex $design(opcond_typ)  1]
+create_opcond -name opcond_fast -process 1.0 \
+  -voltage [lindex $design(opcond_fast) 0] -temperature [lindex $design(opcond_fast) 1]
+
+create_timing_condition -name tc_slow -library_sets {libset_slow} -opcond opcond_slow
+create_timing_condition -name tc_typ  -library_sets {libset_typ}  -opcond opcond_typ
+create_timing_condition -name tc_fast -library_sets {libset_fast} -opcond opcond_fast
+
+create_rc_corner -name rc_slow -temperature [lindex $design(opcond_slow) 1] \
+  -pre_route_res 1.0 -pre_route_cap 1.0 \
+  -pre_route_clock_res 1.0 -pre_route_clock_cap 1.0 \
+  -post_route_res {1.0 1.0 1.0} -post_route_cap {1.0 1.0 1.0}
+create_rc_corner -name rc_typ  -temperature [lindex $design(opcond_typ)  1] \
+  -pre_route_res 1.0 -pre_route_cap 1.0 \
+  -pre_route_clock_res 1.0 -pre_route_clock_cap 1.0 \
+  -post_route_res {1.0 1.0 1.0} -post_route_cap {1.0 1.0 1.0}
+create_rc_corner -name rc_fast -temperature [lindex $design(opcond_fast) 1] \
+  -pre_route_res 1.0 -pre_route_cap 1.0 \
+  -pre_route_clock_res 1.0 -pre_route_clock_cap 1.0 \
+  -post_route_res {1.0 1.0 1.0} -post_route_cap {1.0 1.0 1.0}
+
+create_delay_corner -name dc_slow \
+  -early_timing_condition tc_slow -late_timing_condition tc_slow \
+  -early_rc_corner rc_slow -late_rc_corner rc_slow
+create_delay_corner -name dc_typ \
+  -early_timing_condition tc_typ  -late_timing_condition tc_typ \
+  -early_rc_corner rc_typ  -late_rc_corner rc_typ
+create_delay_corner -name dc_fast \
+  -early_timing_condition tc_fast -late_timing_condition tc_fast \
+  -early_rc_corner rc_fast -late_rc_corner rc_fast
+
+create_constraint_mode -name func_mode -sdc_files [list $design(default_sdc)]
+
+create_analysis_view -name setup_slow -constraint_mode func_mode -delay_corner dc_slow
+create_analysis_view -name hold_fast  -constraint_mode func_mode -delay_corner dc_fast
+create_analysis_view -name view_typ   -constraint_mode func_mode -delay_corner dc_typ
+
+set setup_views {setup_slow}
+set hold_views  {hold_fast}
+set_analysis_view -setup $setup_views -hold $hold_views

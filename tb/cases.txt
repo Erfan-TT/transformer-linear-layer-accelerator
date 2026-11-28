@@ -1,0 +1,17 @@
+0: zero_bias_disabled
+1: bias_only
+2: asymmetric_mode_0
+3: asymmetric_mode_1
+4: asymmetric_mode_2
+5: asymmetric_mode_3
+6: int8_extremes
+7: bias_int32_wrap
+8: saturation_shift_0
+9: negative_arithmetic_shift
+10: saturation_after_shift
+11: shift_31
+12: random_k64_mode0
+13: random_k64_mode3
+14: random_k252_mode2
+15: random_k252_mode3
+16: random_k252_mode1
