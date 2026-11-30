@@ -50,8 +50,8 @@ fig, ax = plt.subplots(figsize=(7.2, 4.4))
 lo = min(period) - 0.25
 ax.axvspan(lo, FLOOR_NS, color=SHADE, zorder=0, linewidth=0)
 ax.axvline(FLOOR_NS, color=INK2, linewidth=1, linestyle=(0, (4, 3)), zorder=1)
-ax.text(FLOOR_NS - 0.06, 0.04, f"floor {FLOOR_NS:.2f} ns, nothing\nbelow it can close:\nSRAM access 5.16\n+ OBI read path 0.50\n+ output delay 0.50\n+ uncertainty 0.07",
-        transform=ax.get_xaxis_transform(), ha="right", va="bottom", fontsize=8, color=INK2)
+ax.text(FLOOR_NS - 0.06, 0.04, f"floor {FLOOR_NS:.2f} ns", transform=ax.get_xaxis_transform(),
+        ha="right", va="bottom", fontsize=8.5, color=INK2)
 
 # line: solid through the met points, dashed into the failing ones
 ax.plot(met_p, met_a, color=BLUE, linewidth=2, zorder=2)
@@ -93,11 +93,6 @@ for s in ("top", "right"):
     ax.spines[s].set_visible(False)
 ax.legend(loc="upper right", frameon=False, fontsize=8.5)
 
-fig.suptitle("basil_linear_accel: synthesis area against clock period", x=0.02, ha="left",
-             fontsize=11, color=INK)
-ax.set_title("Design Compiler compile_ultra, slow_1p08V_125C, 10k wire load.\n"
-             "The 12 SRAM macros (1,155 k µm², the same at every point) are not included.",
-             loc="left", fontsize=8, color=INK2)
 fig.tight_layout()
 fig.savefig(DST, dpi=200)
 print("wrote", DST)
@@ -109,7 +104,7 @@ from matplotlib.patches import Patch
 from matplotlib.text import Text
 
 BG = "#0d1117"
-DARK = {"#ffffff": BG, "#000000": "#e6edf3", BLUE: "#4493f8", INK: "#e6edf3", INK2: "#9198a1",
+DARK = {"#ffffff": BG, "#000000": "#e6edf3", BLUE: "#6d9dd1", INK: "#e6edf3", INK2: "#9198a1",
         GRID: "#30363d", SHADE: "#161b22"}
 
 

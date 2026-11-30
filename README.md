@@ -44,7 +44,7 @@ through the requantization stage.
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="figures/architecture_concept_dark.svg">
-    <img src="figures/architecture_concept.svg" alt="Dataflow: three SRAM banks around the 4x4 PE array" width="88%">
+    <img src="figures/architecture_concept.svg" alt="Dataflow: three SRAM banks around the 4x4 PE array" width="100%">
   </picture>
 </p>
 
@@ -90,10 +90,7 @@ resolved later, by the per-row hybrid adder during readout.
 ### Controller
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="figures/controller_fsm_dark.svg">
-    <img src="figures/controller_fsm.svg" alt="Controller state machine" width="92%">
-  </picture>
+  <img src="figures/controller_fsm.svg" alt="Controller state machine" width="100%">
 </p>
 
 ### RTL block diagram
