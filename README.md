@@ -42,7 +42,10 @@ left, **weights and bias** from the top, and **results** leave to the right
 through the requantization stage.
 
 <p align="center">
-  <img src="figures/architecture_concept.svg" alt="Dataflow: three SRAM banks around the 4x4 PE array" width="88%">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="figures/architecture_concept_dark.svg">
+    <img src="figures/architecture_concept.svg" alt="Dataflow: three SRAM banks around the 4x4 PE array" width="88%">
+  </picture>
 </p>
 
 - **4 × 4 output-stationary PE array.** Every cycle, PE (i, j) adds a
@@ -72,7 +75,10 @@ column j sees its operands exactly j cycles after column 0.
 ### Processing element
 
 <p align="center">
-  <img src="figures/pe_schematic.svg" alt="PE internal schematic" width="100%">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="figures/pe_schematic_dark.svg">
+    <img src="figures/pe_schematic.svg" alt="PE internal schematic" width="100%">
+  </picture>
 </p>
 
 Four radix-4 Booth `mul_block`s produce 5 rows each; together with the S and
@@ -84,13 +90,19 @@ resolved later, by the per-row hybrid adder during readout.
 ### Controller
 
 <p align="center">
-  <img src="figures/controller_fsm.svg" alt="Controller state machine" width="92%">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="figures/controller_fsm_dark.svg">
+    <img src="figures/controller_fsm.svg" alt="Controller state machine" width="92%">
+  </picture>
 </p>
 
 ### RTL block diagram
 
 <p align="center">
-  <img src="figures/block_diagram.svg" alt="RTL block diagram of basil_linear_accel" width="100%">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="figures/block_diagram_dark.svg">
+    <img src="figures/block_diagram.svg" alt="RTL block diagram of basil_linear_accel" width="100%">
+  </picture>
 </p>
 
 | Module | Role |
@@ -131,7 +143,10 @@ produces the C header for the driver.
 | Kernel speedup | **466 ×** (976,644 → 2,098 cycles) | tinyformer linear layers |
 
 <p align="center">
-  <img src="figures/synth_sweep.png" alt="Synthesis area vs clock period" width="58%">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="figures/synth_sweep_dark.png">
+    <img src="figures/synth_sweep.png" alt="Synthesis area vs clock period" width="58%">
+  </picture>
   &nbsp;
   <img src="figures/layout.png" alt="Placed and routed layout" width="60%">
 </p>

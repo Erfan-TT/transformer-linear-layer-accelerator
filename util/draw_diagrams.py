@@ -11,7 +11,7 @@ usage:  python3 util/draw_diagrams.py [outdir]      (default: figures/)
   pe_schematic           inside one PE: Booth multipliers, Dadda tree, S/C
                          accumulator registers
 
-Each is written as .svg (text as paths) and .png.
+Each is written as .svg (text as paths) and .png, light and _dark.
 """
 import math
 import sys
@@ -19,7 +19,10 @@ import sys
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
-from matplotlib.patches import Circle, FancyArrowPatch, FancyBboxPatch, Polygon, Rectangle
+from matplotlib.colors import to_hex, to_rgba
+from matplotlib.lines import Line2D
+from matplotlib.patches import Circle, FancyArrowPatch, FancyBboxPatch, Patch, Polygon, Rectangle
+from matplotlib.text import Text
 
 OUT = sys.argv[1] if len(sys.argv) > 1 else "figures"
 
@@ -36,6 +39,21 @@ DATA = "#3b7dd8"                           # activations / weights
 OUTC = "#2f9e5b"                           # results
 GATE = "#d9822b"                           # gated clock
 BIASC = "#bf3989"                          # bias / load_bias
+
+# dark variant: every light colour above (and the box fills used below) mapped to
+# GitHub's dark palette; save() writes <name>_dark.svg/.png from the same figure
+DARK_BG = "#0d1117"
+DARK = {
+    "#ffffff": "#161b22", "#f6f8fa": "#161b22",
+    "#1f2328": "#e6edf3", "#57606a": "#9198a1", "#8c959f": "#7d8590", "#6e7781": "#8b949e",
+    "#ddeaf8": "#0c2d52", "#3b7dd8": "#4493f8",
+    "#fdebd3": "#3d2610", "#d9822b": "#f0883e",
+    "#fff4e6": "#2a1c0c", "#fffaf3": "#17140f", "#fffdf9": "#17140f",
+    "#d0d7de": "#30363d", "#424a53": "#c9d1d9", "#eef1f4": "#21262d",
+    "#dcf2e3": "#0f3320", "#2f9e5b": "#3fb950",
+    "#efe7fb": "#2b2045", "#8250df": "#a371f7",
+    "#bf3989": "#e85aad",
+}
 
 plt.rcParams.update({"font.family": "DejaVu Sans", "svg.fonttype": "path"})
 MONO = "DejaVu Sans Mono"
@@ -96,11 +114,38 @@ def canvas(w, h):
     return fig, ax
 
 
+def to_dark(c):
+    if isinstance(c, str) and c == "none":
+        return c
+    r = to_rgba(c)
+    if r[3] == 0:
+        return c
+    d = DARK.get(to_hex(r[:3]))
+    return to_rgba(d, r[3]) if d else c
+
+
+def darken(fig):
+    """Recolour a finished figure in place (each artist once)."""
+    for a in set(fig.findobj()):
+        if isinstance(a, Patch):
+            a.set_facecolor(to_dark(a.get_facecolor()))
+            a.set_edgecolor(to_dark(a.get_edgecolor()))
+        elif isinstance(a, Line2D):
+            a.set_color(to_dark(a.get_color()))
+            a.set_markerfacecolor(to_dark(a.get_markerfacecolor()))
+            a.set_markeredgecolor(to_dark(a.get_markeredgecolor()))
+        elif isinstance(a, Text):
+            a.set_color(to_dark(a.get_color()))
+
+
 def save(fig, name):
     for ext in ("svg", "png"):
         fig.savefig(f"{OUT}/{name}.{ext}", dpi=200, facecolor="white")
+    darken(fig)
+    for ext in ("svg", "png"):
+        fig.savefig(f"{OUT}/{name}_dark.{ext}", dpi=200, facecolor=DARK_BG)
     plt.close(fig)
-    print(f"wrote {OUT}/{name}.svg / .png")
+    print(f"wrote {OUT}/{name}[_dark].svg / .png")
 
 
 def legend(ax, x0, y, items, step=3.3, size=8.5):

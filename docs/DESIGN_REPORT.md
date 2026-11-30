@@ -170,11 +170,17 @@ register: the input stage, one register between neighbouring PEs on each
 activation row, and 1 / 2 / 3 / 4 registers on the weight path of columns
 0 / 1 / 2 / 3.
 
-![Dataflow](../figures/architecture_concept.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../figures/architecture_concept_dark.svg">
+  <img src="../figures/architecture_concept.svg" alt="Dataflow">
+</picture>
 
 RTL view: the modules of `basil_linear_accel` and how they connect.
 
-![Block diagram](../figures/block_diagram.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../figures/block_diagram_dark.svg">
+  <img src="../figures/block_diagram.svg" alt="Block diagram">
+</picture>
 
 ### 3.2 Microarchitecture
 
@@ -196,7 +202,10 @@ feed a Dadda tree whose last two rows are the accumulator itself, kept in
 carry-save form (S and Carry), so **the accumulation loop has no carry
 propagation in it**.
 
-![PE schematic](../figures/pe_schematic.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../figures/pe_schematic_dark.svg">
+  <img src="../figures/pe_schematic.svg" alt="PE schematic">
+</picture>
  At the start of a tile, `load_bias` sets S to the bias
 and Carry to 0.
 
@@ -210,7 +219,10 @@ registers hold the whole tile.
 
 **Control.** `controller.sv` handles one tile per START:
 
-![Controller FSM](../figures/controller_fsm.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../figures/controller_fsm_dark.svg">
+  <img src="../figures/controller_fsm.svg" alt="Controller FSM">
+</picture>
 
 | State | Cycles | What happens |
 |---|---|---|
@@ -396,7 +408,10 @@ no period below 6.23 ns can close (4.5).
 
 ### 4.2 Area vs clock period
 
-![Synthesis sweep](../figures/synth_sweep.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../figures/synth_sweep_dark.png">
+  <img src="../figures/synth_sweep.png" alt="Synthesis sweep">
+</picture>
 
 Plotted from `sweep/summary.csv` by `util/plot_sweep.py`. Only the
 standard-cell area is shown; the macro area is constant and would flatten

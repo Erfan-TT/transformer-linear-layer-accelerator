@@ -101,3 +101,36 @@ ax.set_title("Design Compiler compile_ultra, slow_1p08V_125C, 10k wire load.\n"
 fig.tight_layout()
 fig.savefig(DST, dpi=200)
 print("wrote", DST)
+
+# dark variant for GitHub's dark theme: same figure, colours swapped
+from matplotlib.colors import to_hex, to_rgba
+from matplotlib.lines import Line2D
+from matplotlib.patches import Patch
+from matplotlib.text import Text
+
+BG = "#0d1117"
+DARK = {"#ffffff": BG, "#000000": "#e6edf3", BLUE: "#4493f8", INK: "#e6edf3", INK2: "#9198a1",
+        GRID: "#30363d", SHADE: "#161b22"}
+
+
+def dk(c):
+    if isinstance(c, str) and c == "none":
+        return c
+    r = to_rgba(c)
+    d = DARK.get(to_hex(r[:3])) if r[3] else None
+    return to_rgba(d, r[3]) if d else c
+
+
+for a in set(fig.findobj()):
+    if isinstance(a, Patch):
+        a.set_facecolor(dk(a.get_facecolor()))
+        a.set_edgecolor(dk(a.get_edgecolor()))
+    elif isinstance(a, Line2D):
+        a.set_color(dk(a.get_color()))
+        a.set_markerfacecolor(dk(a.get_markerfacecolor()))
+        a.set_markeredgecolor(dk(a.get_markeredgecolor()))
+    elif isinstance(a, Text):
+        a.set_color(dk(a.get_color()))
+DST_DARK = DST.rsplit(".", 1)[0] + "_dark.png"
+fig.savefig(DST_DARK, dpi=200, facecolor=BG)
+print("wrote", DST_DARK)
