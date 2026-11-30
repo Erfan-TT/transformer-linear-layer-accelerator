@@ -104,7 +104,7 @@ from matplotlib.patches import Patch
 from matplotlib.text import Text
 
 BG = "#0d1117"
-DARK = {"#ffffff": BG, "#000000": "#e6edf3", BLUE: "#6d9dd1", INK: "#e6edf3", INK2: "#9198a1",
+DARK = {"#ffffff": BG, "#000000": "#e6edf3", BLUE: "#4493f8", INK: "#e6edf3", INK2: "#9198a1",
         GRID: "#30363d", SHADE: "#161b22"}
 
 

@@ -11,7 +11,7 @@ usage:  python3 util/draw_diagrams.py [outdir]      (default: figures/)
   pe_schematic           inside one PE: Booth multipliers, Dadda tree, S/C
                          accumulator registers
 
-Each is written as .svg (text as paths) and .png; all but the FSM also as _dark.
+Each is written as .svg (text as paths) and .png, light and _dark.
 No titles or captions in the figures: those live in the documents.
 """
 import math
@@ -41,18 +41,19 @@ OUTC = "#2f9e5b"                           # results
 GATE = "#d9822b"                           # gated clock
 BIASC = "#bf3989"                          # bias / load_bias
 
-# dark variant: plain boxes on GitHub's dark background, colour only on the
-# outlines and wires, and muted at that
+# dark variant: every light colour above (and the box fills used below) mapped to
+# GitHub's dark palette; save() writes <name>_dark.svg/.png from the same figure
 DARK_BG = "#0d1117"
-BOXD = "#161b22"
 DARK = {
-    "#ffffff": BOXD, "#f6f8fa": DARK_BG, "#fffaf3": DARK_BG, "#fffdf9": DARK_BG,
-    "#ddeaf8": BOXD, "#fdebd3": BOXD, "#fff4e6": BOXD, "#eef1f4": BOXD, "#dcf2e3": BOXD,
-    "#efe7fb": BOXD,
-    "#1f2328": "#e6edf3", "#57606a": "#9198a1", "#8c959f": "#8b949e", "#6e7781": "#8b949e",
-    "#d0d7de": "#2d333b", "#424a53": "#adbac7",
-    "#3b7dd8": "#6d9dd1", "#d9822b": "#c69a5c", "#2f9e5b": "#73b383", "#8250df": "#a8a3c7",
-    "#bf3989": "#c28aa6",
+    "#ffffff": "#161b22", "#f6f8fa": "#161b22",
+    "#1f2328": "#e6edf3", "#57606a": "#9198a1", "#8c959f": "#7d8590", "#6e7781": "#8b949e",
+    "#ddeaf8": "#0c2d52", "#3b7dd8": "#4493f8",
+    "#fdebd3": "#3d2610", "#d9822b": "#f0883e",
+    "#fff4e6": "#2a1c0c", "#fffaf3": "#17140f", "#fffdf9": "#17140f",
+    "#d0d7de": "#30363d", "#424a53": "#c9d1d9", "#eef1f4": "#21262d",
+    "#dcf2e3": "#0f3320", "#2f9e5b": "#3fb950",
+    "#efe7fb": "#2b2045", "#8250df": "#a371f7",
+    "#bf3989": "#e85aad",
 }
 
 plt.rcParams.update({"font.family": "DejaVu Sans", "svg.fonttype": "path"})
@@ -402,7 +403,7 @@ def block():
 
 
 # ---------------------------------------------------------------------------
-# 3. Controller FSM (light only)
+# 3. Controller FSM
 # ---------------------------------------------------------------------------
 def fsm():
     fig, ax = canvas(0.2, 14.8, -0.75, 9.25, k=0.74)
@@ -471,7 +472,7 @@ def fsm():
          "any state:  CSR RESET → IDLE (status cleared)   ·   read / write error response → ERROR (sticky)\n"
          "START ignored while busy   ·   fire = act_ready & w_ready",
          size=9.5, color=INK2)
-    save(fig, "controller_fsm", dark=False)
+    save(fig, "controller_fsm")
 
 
 # ---------------------------------------------------------------------------

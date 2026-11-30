@@ -90,7 +90,10 @@ resolved later, by the per-row hybrid adder during readout.
 ### Controller
 
 <p align="center">
-  <img src="figures/controller_fsm.svg" alt="Controller state machine" width="100%">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="figures/controller_fsm_dark.svg">
+    <img src="figures/controller_fsm.svg" alt="Controller state machine" width="100%">
+  </picture>
 </p>
 
 ### RTL block diagram

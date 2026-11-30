@@ -219,7 +219,10 @@ registers hold the whole tile.
 
 **Control.** `controller.sv` handles one tile per START:
 
-![Controller FSM](../figures/controller_fsm.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../figures/controller_fsm_dark.svg">
+  <img src="../figures/controller_fsm.svg" alt="Controller FSM">
+</picture>
 
 | State | Cycles | What happens |
 |---|---|---|
